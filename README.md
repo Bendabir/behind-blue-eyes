@@ -2,6 +2,8 @@
 
 This work is linked to a blog post : TODO.
 
+Data and analysis are based on the following study : Hashem, F., Menicacci, C., & Granet, D. B. (2025). Iris color distribution in the United States of America. PLOS One, 20(9), e0312913. https://doi.org/10.1371/journal.pone.0312913
+
 ### Install
 
 ```bash
