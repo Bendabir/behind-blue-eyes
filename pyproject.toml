@@ -14,6 +14,7 @@ dependencies = [
     "httpx>=0.24,<1",
     "trio>=0.33,<1",
     "anyio>=4.0,<5",
+    "pydantic-ai-slim[openai]>=1.0,<2",
 ]
 
 [dependency-groups]
