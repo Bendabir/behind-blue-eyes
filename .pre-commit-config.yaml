@@ -1,0 +1,93 @@
+fail_fast: true
+default_language_version:
+  python: python3.14
+
+repos:
+  # Built-in Rust-native hooks (offline, zero-setup, fastest)
+  - repo: builtin
+    hooks:
+      - id: check-added-large-files
+        priority: 0
+      - id: check-toml
+        priority: 0
+      - id: check-yaml
+        args:
+          - --allow-multiple-documents
+        priority: 0
+      - id: check-json5
+        priority: 0
+      - id: check-merge-conflict
+        args:
+          - --assume-in-merge
+        priority: 0
+      - id: check-symlinks
+        priority: 0
+      - id: destroyed-symlinks
+        priority: 0
+      - id: check-executables-have-shebangs
+        priority: 0
+      - id: check-shebang-scripts-are-executable
+        priority: 0
+      - id: detect-private-key
+        priority: 0
+      - id: end-of-file-fixer
+        priority: 0
+      - id: trailing-whitespace
+        priority: 0
+  # Hooks without builtin support
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: detect-aws-credentials
+        args:
+          - --allow-missing-credentials
+        priority: 0
+      - id: name-tests-test
+        args:
+          - --pytest-test-first
+        priority: 0
+  # Linter use the local virtual env so we can manually and easily use
+  # them if required (instead of using pre-commit aliases...)
+  # Check the code format (rely on local packages)
+  - repo: local
+    hooks:
+      # Fix Python code format
+      - id: ruff-format
+        name: ruff-format
+        language: system
+        entry: uv run ruff format
+        args: ["--force-exclude"]
+        types_or: [python, pyi]
+        priority: 10
+      # Fix various smells in the source code
+      - id: ruff-lint
+        name: ruff-lint
+        language: system
+        entry: uv run ruff check
+        args: ["--force-exclude"]
+        types_or: [python, pyi]
+        priority: 0
+      # Check typing
+      - id: ty
+        name: ty
+        language: system
+        entry: uv run ty check
+        args: ["--force-exclude"]
+        types_or: [python, pyi]
+        priority: 0
+      # Check the project setup is correct
+      - id: uv-lock
+        name: uv-lock
+        language: system
+        entry: uv lock
+        args: [--check]
+        pass_filenames: false
+        files: "(pyproject.toml|uv.lock)$"
+        priority: 0
+  - repo: https://github.com/pre-commit/mirrors-prettier
+    rev: v3.1.0
+    hooks:
+      - id: prettier
+        name: prettier
+        entry: prettier --check --ignore-unknown
+        types_or: [json, markdown, yaml]

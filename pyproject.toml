@@ -1,0 +1,78 @@
+[project]
+name = "behind-blue-eyes"
+version = "1.0.0"
+description = "Are blue-eyed people over-represented in movies and TV shows ?"
+readme = "README.md"
+authors = [{ "name" = "Bendabir", "email" = "ben@bendabir.com" }]
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "typing-extensions>=4.8,<5",
+    "pandas>=3.0,<4",
+    "plotly>=5.18,<6",
+    "nbformat>=4.2,<5",
+]
+
+[dependency-groups]
+dev = [
+    "ipython>=9.0.0,<10",
+    "ipdb>=0.13,<1",
+    "ipykernel>=7.0,<8",
+    "ipywidgets>=8.0,<9",
+]
+lint = [
+    "prek>= 0.3,<1",
+    "ruff>=0.15.0,<1",
+    "ty>=0.0,<1",
+    "pandas-stubs>=3.0,<4",
+]
+
+# --- ruff ---
+[tool.ruff]
+task-tags = ["TODO", "FIXME", "NOTE"]
+select = ["ALL"]
+ignore = [
+    "ANN401", # Dynamically typed expressions (typing.Any) are disallowed
+    "COM812", # Trailing comma missing (handled by Ruff formatter)
+    "D100",   # Missing docstring in public module
+    "D104",   # Missing docstring in public package
+    "FIX001", # No warning on FIXMEs
+    "FIX002", # No warning on TODOs
+    "TC006",  # Use quotes for types in typing.cast (not sure about this one, a bit contradictory)
+    "TC007",  # Use quotes for aliases (not sure about this one, a bit contradictory)
+    "TD001",  # Invalid TODO tag
+    "TD002",  # Missing author in TODO
+    "TD003",  # Missing issue link on the line following the TODO
+]
+unfixable = [
+    "ERA001", # Do not remove commented code by default
+    "F841",   # Do not remove unused variable by default
+]
+
+[tool.ruff.lint.isort]
+combine-as-imports = true
+required-imports = ["from __future__ import annotations"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.ruff.lint.flake8-quotes]
+docstring-quotes = "double"
+
+[tool.ruff.lint.flake8-annotations]
+mypy-init-return = true
+suppress-none-returning = true
+suppress-dummy-args = true
+allow-star-arg-any = true
+
+[tool.ruff.lint.flake8-unused-arguments]
+ignore-variadic-names = true
+
+[tool.ruff.lint.flake8-import-conventions.extend-aliases]
+"annotated_types" = "at"
+"dataclasses" = "dc"
+"datetime" = "dt"
+"functools" = "ft"
+
+# --- ty ---
+[tool.ty.rules]
+all = "error"
