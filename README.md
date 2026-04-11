@@ -21,3 +21,9 @@ uv lock --upgrade
 uv sync --all-extras --all-groups
 uv pip check
 ```
+
+### Files
+
+- [`data/baseline_31.csv`](data/baseline_31.csv) : Raw data per state with grouped categories (Blue/Grey, Brown/Hazel and Green/Other).
+- [`data/baseline_31c.csv`](data/baseline_31c.csv) : Same aggregated data as for `data/baseline_31.csv` but with outliers removed in the Green/Other category for Arizona and California.
+- [`data/baseline_29.csv`](data/baseline_29.csv) : Same aggregated data as for `data/baseline_31.csv` but with Arizona and California removed.
