@@ -1,20 +1,15 @@
 startYear,nconst,appearances,primaryName
-2015,nm0403335,2,Michelle Hurd
 2015,nm0000225,1,Christian Slater
 2015,nm0000352,1,Vincent D'Onofrio
 2015,nm0000360,1,Rebecca De Mornay
 2015,nm0000369,1,Matt Dillon
 2015,nm0000435,1,Daryl Hannah
-2015,nm0000516,1,Lee Majors
 2015,nm0000574,1,Jason Patric
 2015,nm0000703,1,BD Wong
 2015,nm0001184,1,Jenna Elfman
 2015,nm0001303,1,Carla Gugino
-2015,nm0001324,1,Ian Hart
 2015,nm0001406,1,Carol Kane
 2015,nm0001512,1,Mary Elizabeth Mastrantonio
-2015,nm0001573,1,Catherine O'Hara
-2015,nm0001646,1,Ted Raimi
 2015,nm0001722,1,Rufus Sewell
 2015,nm0001952,1,Rubén Blades
 2015,nm0002064,1,Giancarlo Esposito
@@ -24,7 +19,6 @@ startYear,nconst,appearances,primaryName
 2015,nm0005048,1,Thomas Jane
 2015,nm0005064,1,January Jones
 2015,nm0005105,1,Jane Krakowski
-2015,nm0005128,1,Lucy Lawless
 2015,nm0005216,1,Janet McTeer
 2015,nm0005251,1,Carrie-Anne Moss
 2015,nm0005460,1,Mary Steenburgen
@@ -39,11 +33,9 @@ startYear,nconst,appearances,primaryName
 2015,nm0095516,1,Lesley Boone
 2015,nm0114532,1,Rob Brown
 2015,nm0118682,1,Robert Buckley
-2015,nm0132257,1,Bruce Campbell
 2015,nm0134072,1,Bobby Cannavale
 2015,nm0134666,1,Geoffrey Cantor
 2015,nm0158846,1,Kenneth Choi
-2015,nm0166420,1,Cavan Clerkin
 2015,nm0174403,1,Kerry Condon
 2015,nm0188165,1,Michael Cristofer
 2015,nm0193295,1,Cliff Curtis
@@ -56,7 +48,6 @@ startYear,nconst,appearances,primaryName
 2015,nm0231458,1,Colman Domingo
 2015,nm0234668,1,Portia Doubleday
 2015,nm0236495,1,Shawn Doyle
-2015,nm0254402,1,Chris Elliott
 2015,nm0254712,1,Aunjanue Ellis-Taylor
 2015,nm0264579,1,Patrick Fabian
 2015,nm0266441,1,Siobhan Fallon Hogan
@@ -64,18 +55,16 @@ startYear,nconst,appearances,primaryName
 2015,nm0329511,1,Malcolm Goodwin
 2015,nm0348531,1,Danny Gura
 2015,nm0358316,1,Jon Hamm
-2015,nm0358922,1,Emily Hampshire
 2015,nm0362873,1,David Harewood
+2015,nm0403335,1,Michelle Hurd
 2015,nm0416694,1,Lennie James
 2015,nm0424534,1,Ashley Johnson
 2015,nm0425005,1,Dwayne Johnson
-2015,nm0428382,1,Jill Marie Jones
 2015,nm0429363,1,Toby Jones
 2015,nm0460694,1,Robert Knepper
 2015,nm0462673,1,Boris Kodjoe
 2015,nm0500200,1,Chyler Leigh
 2015,nm0502425,1,Melissa Leo
-2015,nm0506405,1,Eugene Levy
 2015,nm0546797,1,Mark Margolis
 2015,nm0570860,1,Rose McIver
 2015,nm0571106,1,Michael McKean
@@ -90,11 +79,8 @@ startYear,nconst,appearances,primaryName
 2015,nm0711805,1,Elden Henson
 2015,nm0726262,1,Max Riemelt
 2015,nm0726492,1,Ron Rifkin
-2015,nm0731897,1,Jennifer Robertson
-2015,nm0732793,1,Karen Robinson
 2015,nm0735440,1,Mel Rodriguez
 2015,nm0758760,1,Colin Salmon
-2015,nm0763631,1,Ray Santiago
 2015,nm0771493,1,Richard Schiff
 2015,nm0781238,1,Amy Sedaris
 2015,nm0781533,1,Rhea Seehorn
@@ -103,7 +89,6 @@ startYear,nconst,appearances,primaryName
 2015,nm0837177,1,Jason Sudeikis
 2015,nm0846480,1,Cary-Hiroyuki Tagawa
 2015,nm0855039,1,David Tennant
-2015,nm0864835,1,Joel Tobeck
 2015,nm0869871,1,Russell Tovey
 2015,nm0893247,1,John Ventimiglia
 2015,nm0907548,1,Benjamin Walker
@@ -135,7 +120,6 @@ startYear,nconst,appearances,primaryName
 2015,nm1416330,1,Jake McDorman
 2015,nm1419635,1,Mehcad Brooks
 2015,nm1425528,1,Aly Michalka
-2015,nm14315472,1,Arpan Das
 2015,nm1434871,1,Wes Chatham
 2015,nm1446779,1,Luke Mitchell
 2015,nm1470498,1,Michael Devine
@@ -143,17 +127,14 @@ startYear,nconst,appearances,primaryName
 2015,nm1486317,1,Alycia Debnam-Carey
 2015,nm1510143,1,Sol Miranda
 2015,nm1526352,1,Jaimie Alexander
-2015,nm1531547,1,Gopal Datt
 2015,nm1552467,1,Florence Faivre
 2015,nm1569067,1,Wilson Bethel
 2015,nm1570774,1,Wynn Everett
 2015,nm1592225,1,Rachael Taylor
 2015,nm1616937,1,Alessandra Mastronardi
-2015,nm1632536,1,Dana DeLorenzo
 2015,nm1668284,1,Brian J. Smith
 2015,nm1671147,1,Cleopatra Coleman
 2015,nm1675671,1,Sara Chase
-2015,nm1682420,1,Dustin Milligan
 2015,nm1693588,1,Tate Ellington
 2015,nm1711829,1,Steven Strait
 2015,nm1713738,1,Mike Carlsen
@@ -169,25 +150,20 @@ startYear,nconst,appearances,primaryName
 2015,nm2123846,1,Carl McDowell
 2015,nm2125623,1,Bridget Regan
 2015,nm2222175,1,Enver Gjokaj
-2015,nm2251884,1,Annie Murphy
 2015,nm2253071,1,Charlie Tahan
 2015,nm2261396,1,Danay Garcia
 2015,nm2274847,1,Lauren Ash
 2015,nm2316907,1,Yasmine Al Massri
-2015,nm2363049,1,Sarah Levy
 2015,nm2384954,1,Azie Tesfai
-2015,nm2391794,1,Dan Levy
 2015,nm2474864,1,Jake McLaughlin
 2015,nm2552034,1,Melissa Benoist
 2015,nm2608689,1,Ellie Kemper
 2015,nm2618083,1,Kaliko Kauahi
-2015,nm2686957,1,Emily Cox
 2015,nm2692146,1,Katie McGrath
 2015,nm2728757,1,Stephen Rider
 2015,nm2794212,1,Eka Darville
 2015,nm2824707,1,J.R. Ramirez
 2015,nm2832695,1,Deborah Ann Woll
-2015,nm2837311,1,Arunabh Kumar
 2015,nm2913119,1,Lena Waithe
 2015,nm2921091,1,Jeremy Jordan
 2015,nm2933542,1,Boyd Holbrook
@@ -196,37 +172,29 @@ startYear,nconst,appearances,primaryName
 2015,nm3095562,1,Tuppence Middleton
 2015,nm3103126,1,Michael Mando
 2015,nm3114205,1,Vaishnavi Sharma
-2015,nm3181771,1,Abhay Mahajan
 2015,nm3183569,1,Tom Degnan
 2015,nm3312554,1,Luke Kleintank
 2015,nm3335453,1,Tom Stevens
 2015,nm3361199,1,Carly Chaikin
 2015,nm3418510,1,Rahul Kohli
-2015,nm3481909,1,Ronjini Chakraborty
-2015,nm3485153,1,James Northcote
 2015,nm3501146,1,Grace Gummer
 2015,nm3520933,1,Ukweli Roach
 2015,nm3634819,1,Francisco Denis
 2015,nm3644706,1,Noël Wells
 2015,nm3747813,1,Megan Guinan
 2015,nm3783235,1,Nichole Sakura
-2015,nm3832707,1,Naveen Kasturia
 2015,nm3867591,1,Tina Desai
 2015,nm3911870,1,Jamie Clayton
 2015,nm4004372,1,Graham Rogers
 2015,nm4066934,1,Stephanie Corneliussen
-2015,nm4101853,1,Alexander Dreymon
 2015,nm4213877,1,Frankie Adams
 2015,nm4270695,1,Tituss Burgess
 2015,nm4383492,1,Audrey Esparza
 2015,nm4446254,1,Cara Gee
 2015,nm4456672,1,Nico Santos
 2015,nm4473692,1,Michael James Shaw
-2015,nm4495529,1,Mark Rowley
-2015,nm4538500,1,Arnas Fedaravicius
 2015,nm4564885,1,Jazmyn Simon
 2015,nm4625680,1,Dominique Tipper
-2015,nm4687524,1,Arielle Carver-O'Neill
 2015,nm4893606,1,Kelly P. Williams
 2015,nm5007663,1,Jon Miyahara
 2015,nm5023615,1,London Brown
@@ -235,21 +203,12 @@ startYear,nconst,appearances,primaryName
 2015,nm5470093,1,Keith L. Williams
 2015,nm5534096,1,Chris Wood
 2015,nm6041749,1,Donovan W. Carter
-2015,nm6351089,1,Millie Brady
 2015,nm6696689,1,Robert Salvador
 2015,nm6835961,1,Alexa Nisenson
-2015,nm6845062,1,Jitendra Kumar
-2015,nm6999212,1,Eliza Butterworth
-2015,nm7113970,1,Pranav Bhasin
 2015,nm7414233,1,Nicole Maines
 2015,nm7496581,1,Shoukath Ansari
 2015,nm7553526,1,Juan Murcia
 2015,nm7609875,1,Naomi Ackie
-2015,nm7964030,1,Timothy Innes
-2015,nm8311745,1,Jasmeet Singh Bhatia
-2015,nm9882116,1,Shreya Singh
-2016,nm1469236,3,Olivia Colman
-2016,nm0000662,2,Kiefer Sutherland
 2016,nm1250791,2,Sterling K. Brown
 2016,nm0000164,1,Anthony Hopkins
 2016,nm0000213,1,Winona Ryder
@@ -258,40 +217,33 @@ startYear,nconst,appearances,primaryName
 2016,nm0000438,1,Ed Harris
 2016,nm0000458,1,William Hurt
 2016,nm0000481,1,Alice Krige
-2016,nm0000596,1,Jonathan Pryce
+2016,nm0000662,1,Kiefer Sutherland
 2016,nm0000671,1,Billy Bob Thornton
 2016,nm0000704,1,Elijah Wood
 2016,nm0001101,1,Ted Danson
-2016,nm0001327,1,David Hasselhoff
 2016,nm0001523,1,Natascha McElhone
-2016,nm0001767,1,Imelda Staunton
 2016,nm0001806,1,John Turturro
 2016,nm0004908,1,Edie Falco
 2016,nm0004999,1,Shawn Hatosy
 2016,nm0005030,1,Jon Huertas
 2016,nm0005042,1,Jason Isaacs
 2016,nm0005188,1,James Marsden
-2016,nm0005202,1,Eric McCormack
 2016,nm0005299,1,Sarah Paulson
 2016,nm0005569,1,Alfre Woodard
 2016,nm0006713,1,Rachael Harris
-2016,nm0047392,1,Marion Bailey
 2016,nm0057217,1,Malcolm Barrett
 2016,nm0068338,1,Kristen Bell
 2016,nm0071847,1,Manu Bennett
 2016,nm0075588,1,Jeannie Berlin
 2016,nm0131966,1,Bill Camp
 2016,nm0158846,1,Kenneth Choi
-2016,nm0165087,1,Jeremy Clarkson
 2016,nm0166061,1,Christian Clemenson
 2016,nm0177933,1,Chris Cooper
 2016,nm0182345,1,David Costabile
 2016,nm0182455,1,Paulo Costanzo
 2016,nm0185431,1,Jonny Coyne
 2016,nm0218810,1,Jeffrey DeMunn
-2016,nm0219465,1,Hugh Dennis
 2016,nm0243233,1,Mark Duplass
-2016,nm0249876,1,Charles Edwards
 2016,nm0255124,1,Tom Ellis
 2016,nm0258474,1,Jake Epstein
 2016,nm0290556,1,James Franco
@@ -303,49 +255,35 @@ startYear,nconst,appearances,primaryName
 2016,nm0318543,1,Joe Gilgun
 2016,nm0339304,1,Bruce Greenwood
 2016,nm0362862,1,Mark Harelik
-2016,nm0385296,1,Paris Hilton
 2016,nm0427728,1,Cherry Jones
 2016,nm0429171,1,Ron Cephas Jones
 2016,nm0461945,1,Mpho Koaho
-2016,nm0491402,1,Hugh Laurie
 2016,nm0507073,1,Damian Lewis
-2016,nm0543748,1,Nigel Mansell
 2016,nm0553269,1,Margo Martindale
-2016,nm0561982,1,James May
 2016,nm0572721,1,Zoe McLellan
 2016,nm0574615,1,Graham McTavish
-2016,nm0580014,1,Tobias Menzies
 2016,nm0601553,1,Mandy Moore
 2016,nm0605081,1,Vanessa Morgan
-2016,nm0621382,1,Michael Nardone
 2016,nm0628601,1,Thandiwe Newton
 2016,nm0640413,1,Kevin J. O'Connor
-2016,nm0665473,1,Bill Paterson
 2016,nm0666739,1,Aaron Paul
-2016,nm0670408,1,Simon Pegg
 2016,nm0671980,1,Kal Penn
-2016,nm0677944,1,Alistair Petrie
-2016,nm0684456,1,Arnold Pinnock
 2016,nm0700712,1,Dominic Purcell
 2016,nm0702572,1,Maggie Q
 2016,nm0713389,1,Tania Raymonde
 2016,nm0744331,1,Theo Rossi
 2016,nm0746125,1,Brandon Routh
 2016,nm0748973,1,Maya Rudolph
-2016,nm0778831,1,Andrew Scott
 2016,nm0780678,1,Nick Searcy
 2016,nm0796875,1,Josh Siegal
 2016,nm0809613,1,Phyllis Smith
 2016,nm0817027,1,Paul Sparks
-2016,nm0817780,1,Jennifer Spence
 2016,nm0852939,1,Myra Lucretia Taylor
 2016,nm0852965,1,Noah Taylor
 2016,nm0868476,1,Pip Torrens
 2016,nm0888022,1,Alan Van Sprang
-2016,nm0890055,1,Indira Varma
 2016,nm0893257,1,Milo Ventimiglia
 2016,nm0919991,1,Tom Welling
-2016,nm0922035,1,Dominic West
 2016,nm0931324,1,Michael Kenneth Williams
 2016,nm0934113,1,Scott Wilson
 2016,nm0939697,1,Evan Rachel Wood
@@ -355,10 +293,8 @@ startYear,nconst,appearances,primaryName
 2016,nm1002664,1,Michael Eklund
 2016,nm1024264,1,Julie Ann Emery
 2016,nm1065454,1,Tricia Helfer
-2016,nm1089991,1,Tom Hiddleston
 2016,nm1092086,1,David Harbour
 2016,nm1094137,1,Molly Gordon
-2016,nm1112955,1,Patrick Gilmore
 2016,nm1126657,1,George MacKay
 2016,nm1154650,1,Samuel Barnett
 2016,nm1204760,1,Kevin Alejandro
@@ -368,12 +304,9 @@ startYear,nconst,appearances,primaryName
 2016,nm1292661,1,Luke Hemsworth
 2016,nm1372572,1,Kelly AuCoin
 2016,nm1395855,1,Simone Missick
-2016,nm1414369,1,Richard Hammond
 2016,nm1419440,1,Ivana Baquero
-2016,nm1443368,1,Brett Gelman
 2016,nm1476601,1,Marc Evan Jackson
 2016,nm1484270,1,Harry Shum Jr.
-2016,nm1489668,1,Leah Cairns
 2016,nm1494168,1,Angela Sarafyan
 2016,nm1550948,1,Ruth Negga
 2016,nm1567198,1,Poorna Jagannathan
@@ -387,7 +320,6 @@ startYear,nconst,appearances,primaryName
 2016,nm1695641,1,Julie Brister
 2016,nm1708414,1,Tobias Segal
 2016,nm1710309,1,Emory Cohen
-2016,nm1741002,1,Matt Smith
 2016,nm1745019,1,Maggie Siff
 2016,nm1779870,1,Brit Marling
 2016,nm1790682,1,Matt Ryan
@@ -405,9 +337,7 @@ startYear,nconst,appearances,primaryName
 2016,nm2255973,1,Donald Glover
 2016,nm2267372,1,Adam Tsekhman
 2016,nm2268905,1,Harold House Moore
-2016,nm2311411,1,MacKenzie Porter
 2016,nm2362068,1,Caity Lotz
-2016,nm2369260,1,Hugh Skinner
 2016,nm2475803,1,Justin Swain
 2016,nm2487268,1,Ian Colletti
 2016,nm2488008,1,Emilia Burns
@@ -420,55 +350,41 @@ startYear,nconst,appearances,primaryName
 2016,nm2788156,1,Beanie Feldstein
 2016,nm2788229,1,Lesley-Ann Brandt
 2016,nm2807560,1,Annaleigh Ashford
-2016,nm2835897,1,Reilly Dolman
 2016,nm2860033,1,Jes Macallan
 2016,nm2860379,1,William Jackson Harper
 2016,nm2884388,1,Chris Sullivan
-2016,nm2946516,1,Claire Foy
 2016,nm3014089,1,Emeraude Toubia
-2016,nm3017529,1,Mike Skinner
 2016,nm3031063,1,Katherine McNamara
 2016,nm3034501,1,Natalia Dyer
 2016,nm3079593,1,Christina Ochoa
 2016,nm3109964,1,Brian Tyree Henry
 2016,nm3147751,1,LaKeith Stanfield
-2016,nm3198781,1,Ben Aldridge
 2016,nm3204288,1,Karen Pittman
 2016,nm3206486,1,Daniel Webber
 2016,nm3254274,1,Manny Jacinto
 2016,nm3472898,1,Aaron Jakubenko
 2016,nm3545872,1,Asia Kate Dillon
 2016,nm3553139,1,Jameela Jamil
-2016,nm3561773,1,J. Alex Brinson
-2016,nm3564817,1,Phoebe Waller-Bridge
 2016,nm3568698,1,Dola Rashad
 2016,nm3616206,1,Nina Arianda
 2016,nm3639013,1,D'Arcy Carden
 2016,nm3681760,1,Carolina Guerra
 2016,nm3841486,1,Adan Canto
-2016,nm3886586,1,Diego Calva
-2016,nm3948952,1,Vanessa Kirby
 2016,nm4123601,1,Dominic Sherwood
 2016,nm4168755,1,Daniel K. Isaac
-2016,nm4245462,1,Jared Abrahamson
-2016,nm4456120,1,Elizabeth Debicki
 2016,nm4466085,1,Ben Robson
 2016,nm4522036,1,Dan Soder
 2016,nm4530936,1,Diana Hopper
 2016,nm4568989,1,Matthew Daddario
 2016,nm4745635,1,Gentry White
-2016,nm4842197,1,Hayley Squires
 2016,nm4867258,1,Lucy Fry
 2016,nm5007473,1,David Sampen
 2016,nm5014360,1,Poppy Drayton
-2016,nm5050435,1,Nesta Cooper
-2016,nm5082535,1,Jenny Rainsford
 2016,nm5114966,1,Maisie Richardson-Sellers
 2016,nm5131141,1,Alisha Wainwright
 2016,nm5155952,1,Brandon Perea
 2016,nm5160895,1,Caleb McLaughlin
 2016,nm5411494,1,Scarlett Estevez
-2016,nm5427486,1,Sian Clifford
 2016,nm5456462,1,Alberto Rosende
 2016,nm5611121,1,Millie Bobby Brown
 2016,nm5772354,1,Leila George
@@ -480,7 +396,6 @@ startYear,nconst,appearances,primaryName
 2016,nm6390427,1,Charlie Heaton
 2016,nm6525603,1,John Clarence Stewart
 2016,nm6564737,1,Joe Keery
-2016,nm6714979,1,Camila Morrone
 2016,nm6806440,1,Finn Cole
 2016,nm6812490,1,Marcus Vanco
 2016,nm6907855,1,Noah Schnapp
@@ -493,7 +408,6 @@ startYear,nconst,appearances,primaryName
 2016,nm8316344,1,Aamya Deva Keroles
 2016,nm8401660,1,Ian Alexander
 2016,nm8532792,1,Bentley
-2016,nm9480985,1,Abbie Eaton
 2017,nm0000368,2,Laura Dern
 2017,nm0387395,2,Wai Ching Ho
 2017,nm3645691,2,Finn Jones
@@ -505,7 +419,6 @@ startYear,nconst,appearances,primaryName
 2017,nm0000244,1,Sigourney Weaver
 2017,nm0000417,1,Crispin Glover
 2017,nm0000492,1,Jennifer Jason Leigh
-2017,nm0000596,1,Jonathan Pryce
 2017,nm0000597,1,Bill Pullman
 2017,nm0000702,1,Reese Witherspoon
 2017,nm0000715,1,Caroline Aaron
@@ -532,9 +445,6 @@ startYear,nconst,appearances,primaryName
 2017,nm0005253,1,Elisabeth Moss
 2017,nm0005266,1,Craig T. Nelson
 2017,nm0005443,1,Jean Smart
-2017,nm0022261,1,Pedro Alonso
-2017,nm0033550,1,Enrique Arce
-2017,nm0034877,1,Jonathan Aris
 2017,nm0055567,1,Demore Barnes
 2017,nm0067989,1,Chrysta Bell
 2017,nm0097504,1,Alex Borstein
@@ -543,21 +453,15 @@ startYear,nconst,appearances,primaryName
 2017,nm0115760,1,Amanda Brugel
 2017,nm0151668,1,Christina Chang
 2017,nm0154632,1,Ricardo Chavira
-2017,nm0159527,1,Navin Chowdhry
 2017,nm0170968,1,Chad L. Coleman
 2017,nm0190497,1,Wilson Cruz
 2017,nm0206257,1,Rosario Dawson
 2017,nm0223527,1,Sacha Dhawan
-2017,nm0228960,1,Richard Dixon
 2017,nm0235652,1,Ann Dowd
-2017,nm0251526,1,Karoline Eichhorn
 2017,nm0256318,1,Lisa Emery
 2017,nm0277213,1,Nathan Fillion
-2017,nm0334318,1,Stephen Graham
 2017,nm0342241,1,Scott Grimes
-2017,nm0362766,1,Tom Hardy
 2017,nm0362955,1,Amy Hargreaves
-2017,nm0371342,1,David Hayman
 2017,nm0372961,1,Jessica Hecht
 2017,nm0383603,1,Freddie Highmore
 2017,nm0385792,1,Marin Hinkle
@@ -567,21 +471,18 @@ startYear,nconst,appearances,primaryName
 2017,nm0427964,1,Doug Jones
 2017,nm0428963,1,Orlando Jones
 2017,nm0429114,1,Richard T. Jones
-2017,nm0436965,1,Stephan Kampwirth
 2017,nm0480775,1,Adam LeFevre
 2017,nm0498247,1,Sheryl Lee
 2017,nm0498449,1,Will Yun Lee
 2017,nm0512934,1,Hamish Linklater
 2017,nm0532235,1,Seth MacFarlane
 2017,nm0534167,1,Peter Macon
-2017,nm0557908,1,Oliver Masucci
 2017,nm0564697,1,Holt McCallany
 2017,nm0574534,1,Ian McShane
 2017,nm0605081,1,Vanessa Morgan
 2017,nm0609114,1,Ebon Moss-Bachrach
 2017,nm0628120,1,Jaime Ray Newman
 2017,nm0648249,1,Timothy Olyphant
-2017,nm0682960,1,Andreas Pietschmann
 2017,nm0710829,1,Anthony Rapp
 2017,nm0731927,1,Kimmy Robertson
 2017,nm0771493,1,Richard Schiff
@@ -600,21 +501,16 @@ startYear,nconst,appearances,primaryName
 2017,nm1032567,1,Pablo Schreiber
 2017,nm1041023,1,Navid Negahban
 2017,nm1058940,1,Scoot McNairy
-2017,nm1063597,1,Maja Schöne
-2017,nm1095324,1,Leo Bill
 2017,nm1115741,1,Lance Barber
 2017,nm1179578,1,Joel Johnstone
-2017,nm1180835,1,Christine Bottomley
 2017,nm1214435,1,Charlie Cox
 2017,nm1221906,1,Jessica Szohr
 2017,nm1256532,1,Jon Bernthal
 2017,nm1269983,1,Krysten Ritter
 2017,nm1282966,1,O-T Fagbenle
-2017,nm1296102,1,Edward Hogg
 2017,nm1306344,1,Stacey Roca
 2017,nm1318596,1,Jemaine Clement
 2017,nm1340638,1,Ricky Whittle
-2017,nm1361530,1,Steve Oram
 2017,nm1382564,1,Dohn Norwood
 2017,nm1392388,1,Elodie Yung
 2017,nm1396022,1,Anna Torv
@@ -624,9 +520,7 @@ startYear,nconst,appearances,primaryName
 2017,nm1433588,1,Jim Parsons
 2017,nm1462340,1,Yetide Badaki
 2017,nm1463709,1,Fiona Gubelmann
-2017,nm1486647,1,Álvaro Morte
 2017,nm1507857,1,Keir Gilchrist
-2017,nm1523587,1,Itziar Ituño
 2017,nm1540404,1,Max Minghella
 2017,nm1577637,1,Josh Stewart
 2017,nm1591496,1,Mike Colter
@@ -638,27 +532,21 @@ startYear,nconst,appearances,primaryName
 2017,nm1653125,1,Albert Jones
 2017,nm1670601,1,Tom Pelphrey
 2017,nm1690270,1,Amber Midthunder
-2017,nm1699346,1,Alba Flores
 2017,nm1711114,1,Skyler Gisondo
 2017,nm1775597,1,Ronnie Rowe
 2017,nm1851028,1,Miles Heizer
 2017,nm1859475,1,Omid Abtahi
-2017,nm1875238,1,Jessica Barden
 2017,nm1888211,1,Jessica Stroup
 2017,nm1890784,1,Michelle Dockery
 2017,nm1910255,1,Dylan Minnette
 2017,nm1925239,1,Jack O'Connell
-2017,nm1935952,1,Jördis Triebel
 2017,nm2014044,1,Jeremie Harris
 2017,nm2068880,1,J. Lee
 2017,nm2088803,1,Yvonne Strahovski
 2017,nm2111303,1,Christian Navarro
-2017,nm2148911,1,Wunmi Mosaku
 2017,nm2193120,1,Hannah Gross
 2017,nm2201555,1,Aubrey Plaza
-2017,nm2216549,1,Úrsula Corberó
 2017,nm2233387,1,Matilda Szydagis
-2017,nm2247629,1,Gemma Whelan
 2017,nm2251717,1,Natalie Paul
 2017,nm2253071,1,Charlie Tahan
 2017,nm2295540,1,Natalie Morales
@@ -667,17 +555,13 @@ startYear,nconst,appearances,primaryName
 2017,nm2450512,1,Alice Kremelberg
 2017,nm2647981,1,Alisha Boe
 2017,nm2676147,1,Jonathan Groff
-2017,nm2772105,1,Oona Chaplin
 2017,nm2773505,1,Jason R. Moore
 2017,nm2779018,1,Floriana Lima
 2017,nm2782504,1,Amy Okuda
 2017,nm2792296,1,Sonequa Martin-Green
-2017,nm2950365,1,Moritz Jahn
-2017,nm2952873,1,Darko Peric
 2017,nm2956530,1,Emily Coutts
 2017,nm2960746,1,Nina Ameri
 2017,nm2961481,1,Mark Jackson
-2017,nm2976580,1,Jessie Buckley
 2017,nm3009512,1,Samantha Soule
 2017,nm3014031,1,Rachel Brosnahan
 2017,nm3171185,1,Sonny Valicenti
@@ -685,22 +569,17 @@ startYear,nconst,appearances,primaryName
 2017,nm3234459,1,Matt Hobby
 2017,nm3400186,1,Julia Garner
 2017,nm3571592,1,Christopher Abbott
-2017,nm3582197,1,Lisa Vicari
 2017,nm3624428,1,Justin Prentice
 2017,nm3687902,1,Antonia Thomas
 2017,nm3831768,1,Bria Samoné Henderson
-2017,nm3836977,1,Louis Hofmann
-2017,nm3867299,1,Alex Lawther
 2017,nm3929887,1,Lili Reinhart
 2017,nm4004372,1,Graham Rogers
 2017,nm4148126,1,Samira Wiley
-2017,nm4223458,1,Esther Acebo
 2017,nm4258393,1,Patrick Kwok-Choon
 2017,nm4311436,1,Adam David Thompson
 2017,nm4423531,1,Drew Ray Tanner
 2017,nm4476951,1,Sara Mitich
 2017,nm4497454,1,Paige Spara
-2017,nm4576436,1,Paul Lux
 2017,nm4689420,1,Carrie Coon
 2017,nm4917921,1,Devin Druid
 2017,nm5023953,1,Giullian Yao Gioiello
@@ -710,7 +589,6 @@ startYear,nconst,appearances,primaryName
 2017,nm5668548,1,Chloe Coleman
 2017,nm5687643,1,Noah Galvin
 2017,nm5735148,1,Liv Hewson
-2017,nm5969653,1,Miguel Herrán
 2017,nm6019117,1,Sofia Hublitz
 2017,nm6161516,1,Camila Mendes
 2017,nm6216001,1,KJ Apa
@@ -723,24 +601,18 @@ startYear,nconst,appearances,primaryName
 2017,nm6862942,1,Raegan Revord
 2017,nm7048307,1,Jessica Frances Dukes
 2017,nm7371202,1,Kayli Carter
-2017,nm7609875,1,Naomi Ackie
 2017,nm7692698,1,Katherine Langford
 2017,nm7718664,1,Montana Jordan
 2017,nm7760882,1,Kobi Frumer
 2017,nm7805169,1,Nicholas Crovetti
 2017,nm7805172,1,Cameron Crovetti
-2017,nm7931969,1,Jaime Lorente
 2017,nm7939956,1,Giorgia Whigham
 2017,nm7994181,1,Casey Cott
 2017,nm8033456,1,Oyin Oladejo
-2017,nm8152860,1,Josh Dylan
 2017,nm8210730,1,Brandon Flynn
 2017,nm8324795,1,Carson Holmes
-2017,nm8679026,1,Ruby-May Martinwood
 2017,nm8846465,1,Matteo Pascale
 2017,nm9341850,1,Zachary Scott Ross
-2018,nm2690647,2,Pankaj Tripathi
-2018,nm5680444,2,Edward Bluemel
 2018,nm6442992,2,Victoria Pedretti
 2018,nm6616259,2,Tati Gabrielle
 2018,nm0000126,1,Kevin Costner
@@ -759,18 +631,13 @@ startYear,nconst,appearances,primaryName
 2018,nm0004051,1,Brian Cox
 2018,nm0004747,1,Wes Bentley
 2018,nm0004787,1,Saffron Burrows
-2018,nm0005094,1,Alex Kingston
 2018,nm0005138,1,Kristin Lehman
 2018,nm0010736,1,Amy Adams
 2018,nm0039162,1,Shawn Ashmore
 2018,nm0046112,1,Penn Badgley
 2018,nm0064015,1,Allyce Beasley
 2018,nm0083655,1,Gil Birmingham
-2018,nm0091035,1,Kim Bodnia
-2018,nm0101400,1,Stuart Bowman
 2018,nm0117709,1,Daniel Brühl
-2018,nm0149441,1,Sheeba Chaddha
-2018,nm0164845,1,Kathy Kiera Clarke
 2018,nm0165101,1,Patricia Clarkson
 2018,nm0175134,1,Chris Conner
 2018,nm0180411,1,Abbie Cornish
@@ -778,18 +645,13 @@ startYear,nconst,appearances,primaryName
 2018,nm0185404,1,Richard Coyle
 2018,nm0205063,1,Lucy Davis
 2018,nm0249921,1,Daryl Edwards
-2018,nm0263368,1,Trevor Eve
 2018,nm0266824,1,Dakota Fanning
 2018,nm0277213,1,Nathan Fillion
-2018,nm0291569,1,Vincent Franklin
 2018,nm0295334,1,Peter Friedman
-2018,nm0322366,1,Nicholas Gleaves
 2018,nm0325989,1,Renée Elise Goldsberry
 2018,nm0327056,1,Michelle Gomez
-2018,nm0328828,1,Matthew Goode
 2018,nm0352778,1,Bill Hader
 2018,nm0369513,1,Cole Hauser
-2018,nm0371846,1,Pippa Haywood
 2018,nm0376716,1,Christina Hendricks
 2018,nm0387773,1,Danny Hoch
 2018,nm0396125,1,Nina Hoss
@@ -798,31 +660,22 @@ startYear,nconst,appearances,primaryName
 2018,nm0409831,1,Michael Irby
 2018,nm0429114,1,Richard T. Jones
 2018,nm0446672,1,Michael Kelly
-2018,nm0451307,1,Saif Ali Khan
 2018,nm0452963,1,Q'orianka Kilcher
 2018,nm0498449,1,Will Yun Lee
 2018,nm0504762,1,Matt Letscher
 2018,nm0505971,1,Ted Levine
 2018,nm0526019,1,Diego Luna
 2018,nm0532193,1,Matthew Macfadyen
-2018,nm0534635,1,Richard Madden
 2018,nm0555094,1,Fermín Martínez
-2018,nm0568400,1,Ian McElhinney
-2018,nm0571160,1,Gina McKee
 2018,nm0582149,1,Chris Messina
 2018,nm0636426,1,Noomi Rapace
-2018,nm0642321,1,Tara Lynne O'Neill
-2018,nm0644897,1,Sandra Oh
 2018,nm0662504,1,Molly Parker
-2018,nm0678656,1,Valarie Pettiford
 2018,nm0682495,1,Wendell Pierce
 2018,nm0700856,1,James Purefoy
-2018,nm0713961,1,Paul Ready
 2018,nm0714147,1,Elizabeth Reaser
 2018,nm0717709,1,Kelly Reilly
 2018,nm0740535,1,Stephen Root
 2018,nm0762153,1,Miguel Sandoval
-2018,nm0789716,1,Fiona Shaw
 2018,nm0802876,1,Retta
 2018,nm0808022,1,Douglas Smith
 2018,nm0808210,1,Forrie J. Smith
@@ -830,9 +683,7 @@ startYear,nconst,appearances,primaryName
 2018,nm0824498,1,Brian Steele
 2018,nm0827170,1,Toby Stephens
 2018,nm0834989,1,Jeremy Strong
-2018,nm0853583,1,Owen Teale
 2018,nm0857620,1,Justin Theroux
-2018,nm0862916,1,Tommy Tiernan
 2018,nm0870913,1,Trieu Tran
 2018,nm0926165,1,Mae Whitman
 2018,nm0934008,1,Reno Wilson
@@ -844,84 +695,59 @@ startYear,nconst,appearances,primaryName
 2018,nm1017951,1,Ato Essandoh
 2018,nm1024107,1,Ambyr Childers
 2018,nm1024677,1,John Krasinski
-2018,nm10273610,1,Claudia Salas
 2018,nm1058940,1,Scoot McNairy
 2018,nm10649711,1,Jay Lycurgo
 2018,nm1136435,1,Courtney Henggeler
 2018,nm1172285,1,Martha Higareda
 2018,nm1172478,1,Joel Kinnaman
 2018,nm1203005,1,Raza Jaffrey
-2018,nm1209486,1,Gregg Chilingirian
-2018,nm1251449,1,Elisabet Gelabert
 2018,nm1297015,1,Emma Stone
 2018,nm1310016,1,Brian Geraghty
 2018,nm1310368,1,Minka Kelly
 2018,nm1370408,1,Joaquín Cosio
-2018,nm1422693,1,Arón Piper
-2018,nm1478846,1,Richard Riddell
 2018,nm1564087,1,Jenna Dewan
 2018,nm1579445,1,Ignacio Serricchio
 2018,nm1595801,1,Alyssa Diaz
-2018,nm1596350,1,Nawazuddin Siddiqui
 2018,nm1597268,1,Mary Mouser
 2018,nm1668265,1,Matt Long
 2018,nm1706767,1,Jonah Hill
-2018,nm1711652,1,Owen McDonnell
 2018,nm1812656,1,Luke Evans
-2018,nm1891185,1,Camille Cottin
 2018,nm1901842,1,Dichen Lachman
 2018,nm1920701,1,Athena Karkanis
-2018,nm1954240,1,Teresa Palmer
 2018,nm1956478,1,Madison Davenport
-2018,nm1965552,1,Nicola Coughlan
-2018,nm1994585,1,Ash Tandon
 2018,nm2024927,1,Alan Ritchson
 2018,nm2047780,1,Melissa O'Neil
 2018,nm2065368,1,Mekia Cox
 2018,nm2080328,1,Kelsey Asbille
-2018,nm2085856,1,Aamir Bashir
 2018,nm2093766,1,Luke Grimes
 2018,nm2130958,1,Alfonso Dosal
 2018,nm2139624,1,John Hoogenakker
-2018,nm2190133,1,Georgina Amorós
 2018,nm2215143,1,Kiernan Shipka
-2018,nm2219430,1,Luke Kenny
 2018,nm2309273,1,Stephen Hill
 2018,nm2318089,1,Kate Siegel
 2018,nm2338470,1,Alejandro Edda
 2018,nm2399046,1,Luna Blaise
 2018,nm2492359,1,Charlotte Ritchie
-2018,nm2570706,1,Sophie Rundle
 2018,nm2592482,1,Scott Nicholson
 2018,nm2719825,1,Oliver Jackson-Cohen
-2018,nm2776317,1,Anjumm Shharma
 2018,nm2796047,1,Josh Dallas
 2018,nm2810593,1,Anthony Carrigan
 2018,nm2824707,1,J.R. Ramirez
-2018,nm2836709,1,Siobhán McSweeney
 2018,nm2861303,1,Manny Montana
 2018,nm2888524,1,Darrell Britt-Gibson
 2018,nm2943328,1,Rightor Doyle
-2018,nm2975619,1,Rasika Dugal
 2018,nm2993012,1,Anna Diop
 2018,nm3057022,1,Sarah Goldberg
 2018,nm3069420,1,Maxwell Jenkins
-2018,nm3069650,1,Jodie Comer
 2018,nm3161916,1,Jacob Bertrand
-2018,nm3170495,1,Ali Fazal
 2018,nm3251812,1,Matthew Shear
 2018,nm3300306,1,Conor Leslie
 2018,nm3340597,1,Betty Gabriel
 2018,nm3354501,1,Vanessa Rubio
-2018,nm3465006,1,Chittaranjan Tripathy
-2018,nm3473336,1,Shaji Chaudhary
-2018,nm3492981,1,Shalini Vatsa
 2018,nm3512758,1,Sarah Snook
 2018,nm3515425,1,Ross Lynch
 2018,nm3596959,1,Jaz Sinclair
 2018,nm3639013,1,D'Arcy Carden
-2018,nm3711953,1,Robert Gilbert
-2018,nm3780043,1,Dylan Llewellyn
 2018,nm3813248,1,Mina Sundwall
 2018,nm3817021,1,Amy-Leigh Hickman
 2018,nm3940521,1,James Monroe Iglehart
@@ -929,32 +755,21 @@ startYear,nconst,appearances,primaryName
 2018,nm4111426,1,Holly Taylor
 2018,nm4120909,1,Tanner Buchanan
 2018,nm4154798,1,Brenton Thwaites
-2018,nm4173131,1,Neeraj Kabi
-2018,nm4274360,1,Malin Buska
-2018,nm4406615,1,Valentina Zenere
-2018,nm4408716,1,Aiysha Hart
 2018,nm4420495,1,Sonoya Mizuno
 2018,nm4438177,1,Lisseth Chavez
 2018,nm4527456,1,Andy Carey
 2018,nm4612692,1,Melissa Roxburgh
-2018,nm4624730,1,Kirby Howell-Baptiste
 2018,nm4683059,1,Gianni DeCenzo
 2018,nm4688589,1,Adam Bernett
 2018,nm4809250,1,Ajay Friese
-2018,nm4876224,1,Jatin Sarna
 2018,nm4927704,1,Xolo Maridueña
 2018,nm4973896,1,Taylor John Smith
-2018,nm4975360,1,Shweta Tripathi
 2018,nm5085683,1,Mckenna Grace
 2018,nm5107752,1,Kathleen Choe
 2018,nm5157662,1,Lulu Wilson
-2018,nm5241810,1,Shahnawaz Pradhan
-2018,nm5308665,1,Louisa Harland
-2018,nm5324035,1,Jamie-Lee O'Donnell
 2018,nm5347988,1,Taylor Russell
 2018,nm5573195,1,Parveen Kaur
 2018,nm5634768,1,Elizabeth Lail
-2018,nm5685980,1,Rajesh Tailang
 2018,nm6096118,1,Sophia Lillis
 2018,nm6245186,1,Luca Padovan
 2018,nm6366417,1,Jefferson White
@@ -965,42 +780,29 @@ startYear,nconst,appearances,primaryName
 2018,nm6909148,1,Curran Walters
 2018,nm6983144,1,Lidya Jewett
 2018,nm7078530,1,Mayra Hermosillo
-2018,nm7263767,1,Mina El Hammani
 2018,nm7340546,1,Eliza Scanlen
-2018,nm7477060,1,Harshita Gaur
 2018,nm7509279,1,Teagan Croft
 2018,nm7566507,1,Isaiah Stannard
-2018,nm7780301,1,Sean Delaney
 2018,nm7821296,1,Tilly Keeper
-2018,nm8090765,1,Saoirse-Monica Jackson
-2018,nm8149945,1,Miguel Bernardeau
-2018,nm8241694,1,Itzan Escamilla
 2018,nm8341039,1,Paxton Singleton
 2018,nm8430918,1,Everleigh McDonell
 2018,nm9124071,1,Chance Perdomo
-2018,nm9157672,1,Elnaaz Norouzi
 2018,nm9281686,1,Brecken Merrill
-2018,nm9289143,1,André Lamoglia
 2018,nm9436291,1,Scarlett Abinante
-2018,nm9648243,1,Omar Ayuso
 2018,nm9709536,1,Adeline Rudolph
 2018,nm9822829,1,Jack Messina
-2019,nm0048159,2,Ariyon Bakare
 2019,nm2070427,2,Tom Mison
-2019,nm0000096,1,Gillian Anderson
 2019,nm0000098,1,Jennifer Aniston
 2019,nm0000409,1,Brendan Fraser
 2019,nm0000422,1,John Goodman
 2019,nm0000460,1,Jeremy Irons
 2019,nm0000491,1,John Leguizamo
-2019,nm0000531,1,Frances McDormand
 2019,nm0000702,1,Reese Witherspoon
 2019,nm0000775,1,Christina Applegate
 2019,nm0001057,1,Toni Collette
 2019,nm0001082,1,Billy Crudup
 2019,nm0001096,1,Timothy Dalton
 2019,nm0001283,1,Louis Gossett Jr.
-2019,nm0001669,1,Miranda Richardson
 2019,nm0001721,1,Chloë Sevigny
 2019,nm0001745,1,Stellan Skarsgård
 2019,nm0001833,1,Emily Watson
@@ -1018,8 +820,7 @@ startYear,nconst,appearances,primaryName
 2019,nm0005569,1,Alfre Woodard
 2019,nm0022306,1,Laz Alonso
 2019,nm0039051,1,Elizabeth Ashley
-2019,nm0046277,1,Bae Doona
-2019,nm0048075,1,Manoj Bajpayee
+2019,nm0048159,1,Ariyon Bakare
 2019,nm0050959,1,Pedro Pascal
 2019,nm0089217,1,Orlando Bloom
 2019,nm0093589,1,Matt Bomer
@@ -1032,26 +833,19 @@ startYear,nconst,appearances,primaryName
 2019,nm0235336,1,Suzzanne Douglas
 2019,nm0243233,1,Mark Duplass
 2019,nm0272173,1,Colm Feore
-2019,nm0315041,1,Ricky Gervais
 2019,nm0327056,1,Michelle Gomez
-2019,nm0358316,1,Jon Hamm
 2019,nm0364807,1,Jamie Harris
 2019,nm0364813,1,Jared Harris
 2019,nm0397110,1,Andrew Howard
-2019,nm0421332,1,Ashley Jensen
 2019,nm0427964,1,Doug Jones
-2019,nm0444617,1,Will Keen
 2019,nm0487594,1,Liza Lapira
 2019,nm0502097,1,Kai Lennox
-2019,nm0533489,1,Doon Mackichan
 2019,nm0536723,1,Valerie Mahaffey
 2019,nm0564402,1,Simon McBurney
-2019,nm0592135,1,Lin-Manuel Miranda
 2019,nm0597388,1,Jason Momoa
 2019,nm0621788,1,Niecy Nash
 2019,nm0625789,1,Tim Blake Nelson
 2019,nm0666198,1,Edi Patterson
-2019,nm0677944,1,Alistair Petrie
 2019,nm0680983,1,Elliot Page
 2019,nm0724833,1,Jean-Michel Richaud
 2019,nm0728795,1,Paul Ritter
@@ -1059,29 +853,13 @@ startYear,nconst,appearances,primaryName
 2019,nm0741103,1,Misty Rosas
 2019,nm0755267,1,Katee Sackhoff
 2019,nm0786639,1,Brendan Sexton III
-2019,nm0790688,1,Michael Sheen
-2019,nm0815317,1,Nina Sosanya
-2019,nm0855039,1,David Tennant
 2019,nm0873744,1,Sam Troughton
 2019,nm0881631,1,Karl Urban
-2019,nm0915453,1,Tony Way
 2019,nm0921551,1,Hannah Leder
 2019,nm0923266,1,Merritt Wever
 2019,nm0930707,1,Gregory Alan Williams
 2019,nm0931324,1,Michael Kenneth Williams
-2019,nm0934362,1,Penelope Wilton
-2019,nm0996942,1,Kerry Godliman
 2019,nm10040186,1,Asante Blackk
-2019,nm10224064,1,Kim Hyun-bin
-2019,nm10228854,1,Aimee Lou Wood
-2019,nm10319781,1,Harish Peddinti
-2019,nm10416037,1,Shahab Ali
-2019,nm10468994,1,Aritro Rudraneil Banerjee
-2019,nm10487216,1,Ashlesha Thakur
-2019,nm10487217,1,Vedant Sinha
-2019,nm10537345,1,Anti
-2019,nm10609388,1,Urvi Singh
-2019,nm1069587,1,Darshan Kumaar
 2019,nm1102278,1,Antony Starr
 2019,nm1102891,1,Kristen Schaal
 2019,nm1104131,1,Danny McBride
@@ -1094,7 +872,6 @@ startYear,nconst,appearances,primaryName
 2019,nm1406764,1,Noah Harpster
 2019,nm1408543,1,David Gyasi
 2019,nm1416900,1,Shantel VanSanten
-2019,nm1421465,1,Priyamani
 2019,nm1441925,1,Eric Lange
 2019,nm1449215,1,Anthony Atamanuik
 2019,nm1515989,1,Mark Proksch
@@ -1105,7 +882,6 @@ startYear,nconst,appearances,primaryName
 2019,nm1692978,1,Keong Sim
 2019,nm1708957,1,Tamzin Merchant
 2019,nm1711114,1,Skyler Gisondo
-2019,nm1741856,1,Ahsaas Channa
 2019,nm1750371,1,Marsha Stephanie Blake
 2019,nm1756121,1,Nathan Mitchell
 2019,nm1763049,1,April Bowlby
@@ -1113,36 +889,26 @@ startYear,nconst,appearances,primaryName
 2019,nm1792900,1,Brandon Scott
 2019,nm1835523,1,Adam Nagaitis
 2019,nm1854211,1,Charlie Barnett
-2019,nm1854269,1,Diane Morgan
 2019,nm1900772,1,Jessie T. Usher
 2019,nm1913091,1,Victoria Tate
 2019,nm1917193,1,Blake Ellis
 2019,nm1956628,1,Lateef Crowder
 2019,nm2003700,1,Chace Crawford
-2019,nm2034064,1,Simone Kirby
 2019,nm2054113,1,Mahesh Jadu
-2019,nm2055792,1,Ruta Gedmintas
 2019,nm2138746,1,Olivia Cheng
-2019,nm2163627,1,Maggie Service
 2019,nm2205243,1,Jeremy Bobb
-2019,nm2235721,1,Ruth Wilson
-2019,nm2235764,1,Tom Basden
 2019,nm2322864,1,Chris Bartlett
 2019,nm2335154,1,Sara Vickers
 2019,nm2336905,1,Cassidy Freeman
 2019,nm2336966,1,Greta Lee
-2019,nm2352559,1,Ju Ji-hoon
-2019,nm2440627,1,Ryu Seung-ryong
 2019,nm2486357,1,Wrenn Schmidt
 2019,nm2523072,1,Michael Socha
 2019,nm2532658,1,Marquis Rodriguez
 2019,nm2584392,1,Tom Hopper
 2019,nm2623492,1,Hera Hilmar
-2019,nm2633535,1,Asa Butterfield
 2019,nm2646861,1,Emily Swallow
 2019,nm2654829,1,Maude Apatow
 2019,nm2796745,1,Adam Devine
-2019,nm2809631,1,Kedar Williams-Stirling
 2019,nm2832703,1,Matthew Zuk
 2019,nm2858875,1,Sydney Sweeney
 2019,nm2872264,1,Anna Shaffer
@@ -1155,27 +921,17 @@ startYear,nconst,appearances,primaryName
 2019,nm3037999,1,Bart Edwards
 2019,nm3060644,1,Max Jenkins
 2019,nm3172325,1,Ritesh Rajan
-2019,nm3192510,1,Sharib Hashmi
 2019,nm3204288,1,Karen Pittman
 2019,nm3239803,1,Kaitlyn Dever
-2019,nm3242983,1,Kang Sin-cheol
 2019,nm3244078,1,David Castañeda
-2019,nm3315134,1,Joe Wilkinson
 2019,nm3332884,1,Austin Hébert
 2019,nm3341156,1,Jodi Balfour
-2019,nm3382412,1,Michelle Greenidge
 2019,nm3492152,1,Karla Crome
-2019,nm3606487,1,Samantha Ruth Prabhu
-2019,nm3632004,1,Rajesh Kumar
-2019,nm3726588,1,Kim Seung-hun
-2019,nm3754545,1,Joo Suk-tae
 2019,nm3793647,1,Tony Cavalero
-2019,nm3916302,1,Shreya Dhanwanthary
 2019,nm3918035,1,Zendaya
 2019,nm3929195,1,Erin Moriarty
 2019,nm3954896,1,Kylie Bunbury
 2019,nm3981559,1,Amber Friendly
-2019,nm4007453,1,Brian Fisher
 2019,nm4058898,1,Diane Guerrero
 2019,nm4144312,1,Caleel Harris
 2019,nm4362505,1,Andrew Gower
@@ -1191,48 +947,29 @@ startYear,nconst,appearances,primaryName
 2019,nm5376232,1,Ethan Herisse
 2019,nm5394949,1,Omar Maskati
 2019,nm5438541,1,Joey Batey
-2019,nm5488579,1,Mimi Keene
 2019,nm5507408,1,Mimî M Khayisa
 2019,nm5584344,1,Yahya Abdul-Mateen II
-2019,nm5598573,1,Kit Connor
 2019,nm5709125,1,Ritu Arya
 2019,nm5857106,1,Natasia Demetriou
 2019,nm5863722,1,Eden Epstein
-2019,nm5874950,1,Jun Suk-ho
 2019,nm5994098,1,Archie Madekwe
 2019,nm6090983,1,Dylan Schombing
 2019,nm6150071,1,Tomer Capone
 2019,nm6200897,1,Aidan Gallagher
 2019,nm6268124,1,Riley Shanahan
-2019,nm6748436,1,Dafne Keen
-2019,nm6845060,1,Ranjan Raj
-2019,nm6845062,1,Jitendra Kumar
-2019,nm6875641,1,Arun Kumar
 2019,nm6951450,1,Jordan Claire Robbins
-2019,nm6967441,1,Ncuti Gatwa
 2019,nm7051533,1,Alexa Demie
 2019,nm7183747,1,Luke Roessler
 2019,nm7232332,1,Karen Fukuhara
 2019,nm7255172,1,Gavin Munn
-2019,nm7287295,1,Alam Khan
 2019,nm7306447,1,Leilani Shiu
 2019,nm7408600,1,Coral Peña
-2019,nm7802961,1,Mayur More
-2019,nm7950698,1,Gloria Obianyo
-2019,nm8076281,1,Emma Mackey
 2019,nm8284671,1,Arty Froushan
 2019,nm8287501,1,Emmy Raver-Lampman
 2019,nm8463347,1,Freya Allan
-2019,nm8623936,1,Kim Hye-jun
 2019,nm8624059,1,Jacob Elordi
-2019,nm8874222,1,Connor Swindells
-2019,nm9157740,1,Chinenye Ezeudu
-2019,nm9202509,1,Sam Taylor Buck
-2019,nm9369780,1,Amir Wilson
 2019,nm9476408,1,Hunter Schafer
-2019,nm9541537,1,Kim Sungkyu
 2019,nm9923141,1,Anya Chalotra
-2019,nm9925449,1,Revathi Pillai
 2020,nm0131966,2,Bill Camp
 2020,nm2554244,2,Owen Daniels
 2020,nm0000173,1,Nicole Kidman
@@ -1254,7 +991,6 @@ startYear,nconst,appearances,primaryName
 2020,nm0005394,1,Jeri Ryan
 2020,nm0039148,1,Aaron Ashmore
 2020,nm0078751,1,Kay Bess
-2020,nm0078847,1,Claudia Besso
 2020,nm0136797,1,Steve Carell
 2020,nm0147689,1,Derek Cecil
 2020,nm0175916,1,Paddy Considine
@@ -1266,89 +1002,57 @@ startYear,nconst,appearances,primaryName
 2020,nm0233972,1,Dina Doron
 2020,nm0261595,1,Charles Esten
 2020,nm0325221,1,Iddo Goldberg
-2020,nm0348481,1,Neena Gupta
 2020,nm0385639,1,Brendan Hines
-2020,nm0402360,1,Brendan Hunt
 2020,nm0403335,1,Michelle Hurd
-2020,nm0451174,1,Arshad Warsi
 2020,nm0482141,1,Don Lake
 2020,nm0484541,1,Amy Landecker
 2020,nm0503800,1,Philippine Leroy-Beaulieu
 2020,nm0562365,1,Delia Mayer
 2020,nm0568501,1,John McEnroe
-2020,nm0570083,1,Aislín McGuckin
 2020,nm0577982,1,Harry Melling
 2020,nm0578766,1,Marc Menchaca
 2020,nm0578853,1,Ben Mendelsohn
 2020,nm0629855,1,Julianne Nicholson
 2020,nm0633223,1,Cynthia Nixon
-2020,nm0633579,1,Eleanor Noble
 2020,nm0683467,1,Alison Pill
 2020,nm0717157,1,Alex Reid
 2020,nm0766708,1,Sherri Saum
 2020,nm0836121,1,Michael Stuhlbarg
-2020,nm0837177,1,Jason Sudeikis
-2020,nm0842596,1,Jeremy Swift
 2020,nm0875768,1,Jessica Tuck
 2020,nm0891485,1,Yul Vazquez
 2020,nm0926086,1,Isiah Whitlock Jr.
-2020,nm0944834,1,Raghubir Yadav
-2020,nm1017334,1,Juno Temple
-2020,nm10258882,1,Brinda Trivedi
 2020,nm10322890,1,Evan Evagora
 2020,nm1032473,1,Thomas Brodie-Sangster
-2020,nm10695425,1,Eliot Salt
 2020,nm10699644,1,Sophia Tatum
 2020,nm10826558,1,Maitreyi Ramakrishnan
 2020,nm1085051,1,Santiago Cabrera
-2020,nm10881552,1,Chandan Roy
 2020,nm11015137,1,Ronit Asheri
 2020,nm1137659,1,Kathleen Rose Perkins
 2020,nm1143816,1,Lily Rabe
-2020,nm11492984,1,Ayyushi Mehta
 2020,nm1150144,1,Cullen Moss
 2020,nm1156818,1,William Abadie
-2020,nm11616837,1,Samma Ibrahim
-2020,nm11735898,1,Reem Abd El Kader
 2020,nm1183149,1,Edgar Ramírez
-2020,nm11877934,1,Batie Khalil
-2020,nm11976457,1,Himanshu Kohli
-2020,nm12495650,1,Rushdy El Shamy
 2020,nm1274111,1,Andrea Rosen
-2020,nm12872303,1,Bulloo Kumar
-2020,nm1365305,1,Liz MacRae
-2020,nm13667555,1,Sanvikaa
 2020,nm1379938,1,Travis Fimmel
 2020,nm1426855,1,Roberto Urbina
-2020,nm1428293,1,Pawan Chopra
 2020,nm1470498,1,Michael Devine
 2020,nm1490183,1,Jon Jon Briones
-2020,nm1492850,1,Juliette Gosselin
-2020,nm1493836,1,Gul Panag
 2020,nm1495361,1,Gera Sandler
-2020,nm1532833,1,Daniel Rindress-Kay
 2020,nm1567198,1,Poorna Jagannathan
 2020,nm1581670,1,Darby Stanchfield
 2020,nm1587729,1,Finn Wittrock
 2020,nm1595086,1,Katie McGuinness
 2020,nm1620741,1,Lucien Laviscount
 2020,nm1716636,1,Marielle Heller
-2020,nm1717255,1,Philip Shahbaz
-2020,nm1821446,1,Hannah Waddingham
-2020,nm1979258,1,Chirag Vohra
 2020,nm1995781,1,Adam Shapiro
 2020,nm2057795,1,David Mandelbaum
 2020,nm2064412,1,Robbie Amell
-2020,nm2073429,1,Brett Goldstein
 2020,nm2129444,1,Alice Englert
 2020,nm2205243,1,Jeremy Bobb
 2020,nm2226071,1,Alison Wright
 2020,nm2276542,1,Janina Elkin
 2020,nm2316017,1,Mickey Sumner
 2020,nm2355635,1,Ben Schwartz
-2020,nm2363939,1,Pratik Gandhi
-2020,nm2493744,1,Hemant Kher
-2020,nm2497366,1,Sarah Greene
 2020,nm2611074,1,Sheila Vand
 2020,nm2708109,1,Bruno Gouery
 2020,nm2719825,1,Oliver Jackson-Cohen
@@ -1356,22 +1060,14 @@ startYear,nconst,appearances,primaryName
 2020,nm2827538,1,Zainab Johnson
 2020,nm2862041,1,Connor Jessup
 2020,nm2934314,1,Lily Collins
-2020,nm2945137,1,Nick Mohammed
 2020,nm2969015,1,Lena Hall
 2020,nm2976800,1,Isa Briones
 2020,nm3033454,1,Ismael Cruz Cordova
-2020,nm3054665,1,Swastika Mukherjee
 2020,nm3083350,1,Charlie Carver
-2020,nm3119556,1,Sunita Rajwar
-2020,nm3145634,1,Tao Tsuchiya
 2020,nm3188162,1,Lilli Kay
-2020,nm3189957,1,Anurag Arora
-2020,nm3192510,1,Sharib Hashmi
 2020,nm3218692,1,Madelyn Cline
 2020,nm3418510,1,Rahul Kohli
 2020,nm3434168,1,Dave Theune
-2020,nm3438835,1,Éanna Hardwicke
-2020,nm3454576,1,Amey Wagh
 2020,nm3469242,1,Jaren Lewison
 2020,nm3594940,1,Ashley Park
 2020,nm3614131,1,Austin North
@@ -1379,20 +1075,10 @@ startYear,nconst,appearances,primaryName
 2020,nm3698103,1,Andy Allo
 2020,nm3707003,1,Kevin Bigley
 2020,nm3769827,1,Allegra Edwards
-2020,nm3783700,1,Seán Doyle
 2020,nm3812313,1,Benjamin Norris
-2020,nm3821986,1,Rushdi Al Shami
-2020,nm3834378,1,Ayaka Miyoshi
 2020,nm3838034,1,Griffin Gluck
-2020,nm3916302,1,Shreya Dhanwanthary
-2020,nm3943919,1,Razane Jammal
-2020,nm4002765,1,Faisal Rashid
 2020,nm4006608,1,Chloe Pirrie
-2020,nm4045010,1,Abhishek Banerjee
-2020,nm4081467,1,Kento Yamazaki
 2020,nm4098776,1,Tahirah Sharif
-2020,nm4173131,1,Neeraj Kabi
-2020,nm4188433,1,Jaideep Ahlawat
 2020,nm4253884,1,Camille Razat
 2020,nm4377526,1,Daveed Diggs
 2020,nm4440308,1,Jimi Stanton
@@ -1400,18 +1086,12 @@ startYear,nconst,appearances,primaryName
 2020,nm4497202,1,Jimmy O. Yang
 2020,nm4518657,1,Amanda Collin
 2020,nm4550131,1,Hector Duran
-2020,nm4572440,1,Karla Maatouk
 2020,nm4586054,1,Richa Moorjani
 2020,nm4633678,1,Amelia Eve
-2020,nm4651633,1,Phil Dunster
 2020,nm4652001,1,Benjamin Flores Jr.
 2020,nm4862056,1,Niamh Algar
 2020,nm4881498,1,Josh Banday
-2020,nm4949471,1,Barun Sobti
-2020,nm5014874,1,Jay Upadhyay
 2020,nm5021372,1,Ramona Young
-2020,nm5092260,1,Vishesh Bansal
-2020,nm5131331,1,Ashok Pathak
 2020,nm5200476,1,Wyatt Oleff
 2020,nm5260792,1,Carlacia Grant
 2020,nm5349813,1,Abubakar Salim
@@ -1420,55 +1100,34 @@ startYear,nconst,appearances,primaryName
 2020,nm5597834,1,Petrice Jones
 2020,nm5627954,1,Winta McGrath
 2020,nm5634295,1,Tawny Newsome
-2020,nm5708540,1,Desmond Eastwood
-2020,nm5873799,1,Ishwak Singh
 2020,nm5896355,1,Anya Taylor-Joy
-2020,nm5947725,1,Anupriya Goenka
 2020,nm6024635,1,Shira Haas
 2020,nm6043149,1,J.D.
 2020,nm6045536,1,Madison Bailey
 2020,nm6096118,1,Sophia Lillis
 2020,nm6292935,1,Andrene Ward-Hammond
-2020,nm6294201,1,Durgesh Kumar
-2020,nm6327727,1,Nijirô Murakami
 2020,nm6442992,1,Victoria Pedretti
 2020,nm6481846,1,Drew Starkey
 2020,nm6584283,1,Edan Alexander
 2020,nm6651162,1,Darren Barnet
-2020,nm6703520,1,Kola Bokinni
-2020,nm6763126,1,Faisal Malik
 2020,nm6795924,1,Chase Stokes
-2020,nm6845062,1,Jitendra Kumar
-2020,nm6911859,1,India Mullen
 2020,nm6923756,1,Amit Rahav
 2020,nm7006860,1,Matilda De Angelis
 2020,nm7248827,1,Cynthia Erivo
-2020,nm7280695,1,Ridhi Dogra
-2020,nm7360356,1,Kumkum Das
-2020,nm7373201,1,Aya Asahina
 2020,nm7415871,1,Noah Jupe
 2020,nm7446337,1,Sam Otto
 2020,nm7476826,1,Aidan Wojtak-Hissong
-2020,nm7605611,1,Jagjeet Sandhu
 2020,nm7666229,1,Jeff Wilbusch
 2020,nm7669135,1,Jackson Robert Scott
 2020,nm7702012,1,Zachary S. Williams
-2020,nm7970128,1,Gaurav Arora
 2020,nm8012842,1,Sofia Bryant
 2020,nm8086446,1,Richard Ellis
 2020,nm8176857,1,Keith Machekanyanga
 2020,nm8241356,1,Aasiya Shah
-2020,nm8325099,1,Aya Samaha
-2020,nm8402992,1,Daisy Edgar-Jones
-2020,nm8504865,1,Toheeb Jimoh
 2020,nm8720005,1,Paul Forman
 2020,nm8740446,1,Samuel Arnold
 2020,nm8837339,1,Rudy Pankow
-2020,nm8928046,1,Rishi Kulshreshtha
-2020,nm8958770,1,Paul Mescal
 2020,nm8965431,1,Ivy Wong
-2020,nm8971440,1,Nikita Grover
-2020,nm8984706,1,Frank Blake
 2020,nm9200906,1,Lili Rosen
 2020,nm9212959,1,Ethan Hazzard
 2020,nm9458718,1,Moses Ingram
@@ -1477,9 +1136,7 @@ startYear,nconst,appearances,primaryName
 2020,nm9543673,1,Lee Rodriguez
 2020,nm9545537,1,Felix Jamieson
 2020,nm9548332,1,Isla Johnston
-2020,nm9562738,1,Ahmed Amin
 2020,nm9684220,1,Hallea Jones
-2020,nm9703400,1,Anjali Barot
 2020,nm9974256,1,Benjamin Evan Ainsworth
 2021,nm2917725,2,Raymond Ablack
 2021,nm0000188,1,Steve Martin
@@ -1520,7 +1177,6 @@ startYear,nconst,appearances,primaryName
 2021,nm0206257,1,Rosario Dawson
 2021,nm0267812,1,Vera Farmiga
 2021,nm0281448,1,Kate Fleetwood
-2021,nm0322510,1,Georgie Glen
 2021,nm0322748,1,Amos Glick
 2021,nm0324658,1,Walton Goggins
 2021,nm0340973,1,Jon Gries
@@ -1530,8 +1186,6 @@ startYear,nconst,appearances,primaryName
 2021,nm0388931,1,Jackie Hoffman
 2021,nm0427681,1,Carey Jones
 2021,nm0483520,1,Jenna Lamia
-2021,nm0496932,1,Lee Byung-hun
-2021,nm0497631,1,Lee Jung-jae
 2021,nm0534205,1,Daniel MacPherson
 2021,nm0542994,1,Terrence Mann
 2021,nm0571964,1,Ray McKinnon
@@ -1539,7 +1193,6 @@ startYear,nconst,appearances,primaryName
 2021,nm0629855,1,Julianne Nicholson
 2021,nm0647634,1,Elizabeth Olsen
 2021,nm0664727,1,David Pasquesi
-2021,nm0682634,1,Hervé Pierre
 2021,nm0683253,1,Rosamund Pike
 2021,nm0702841,1,Ke Huy Quan
 2021,nm0719637,1,Jeremy Renner
@@ -1548,86 +1201,61 @@ startYear,nconst,appearances,primaryName
 2021,nm0748620,1,Paul Rudd
 2021,nm0751518,1,Wyatt Russell
 2021,nm0752407,1,Amy Ryan
-2021,nm0756203,1,Ludivine Sagnier
 2021,nm0765597,1,Peter Sarsgaard
-2021,nm0814331,1,Anup Soni
 2021,nm0821817,1,Josh Stamberg
 2021,nm0836121,1,Michael Stuhlbarg
 2021,nm0876138,1,Alan Tudyk
 2021,nm0897400,1,Tracy Vilar
-2021,nm10060647,1,Ankur Pathak
-2021,nm10146039,1,Tyler Howitt
 2021,nm10183690,1,Dónal Finn
-2021,nm10232413,1,Aston McAuley
 2021,nm10291275,1,Jack Mulhern
 2021,nm10306608,1,Lou Llobell
 2021,nm1034338,1,Elizabeth Bowen
-2021,nm10354326,1,Jeeveshu Ahluwalia
-2021,nm10363321,1,Shirine Boutella
-2021,nm1059827,1,Tom Choi
 2021,nm1060447,1,David Lengel
 2021,nm1063517,1,Kathryn Hahn
-2021,nm1082477,1,Omar Sy
 2021,nm1089991,1,Tom Hiddleston
 2021,nm1107001,1,Anthony Mackie
 2021,nm11118231,1,Izzy King
-2021,nm11170246,1,Mahender Bisht
 2021,nm11224843,1,Audie Rick
 2021,nm1157358,1,Michelle Monaghan
 2021,nm1159251,1,Jayne Houdyshell
 2021,nm11677561,1,Annarah Cymone
 2021,nm1195855,1,Lee Pace
 2021,nm11971879,1,Rylea Nevaeh Whittet
-2021,nm1202905,1,Clotilde Hesme
 2021,nm1206818,1,LaMonica Garrett
 2021,nm12117144,1,Alaqua Cox
-2021,nm12216024,1,Mamadou Haidara
-2021,nm12216026,1,Etan Simon
 2021,nm12280869,1,Gratiela Brancusi
 2021,nm1247407,1,Julia Jones
 2021,nm1268158,1,Dania Ramirez
-2021,nm12745887,1,Gayatri Bhardwaj
-2021,nm12816916,1,Devraj Patel
 2021,nm1285342,1,Laura Birn
 2021,nm13143634,1,Amie Donald
 2021,nm1320827,1,Randall Park
 2021,nm1323822,1,Adepero Oduye
 2021,nm1358539,1,Jennifer Carpenter
-2021,nm13728438,1,Jeon Young-soo
 2021,nm1411125,1,Selena Gomez
 2021,nm1418096,1,Samantha Sloyan
 2021,nm1472917,1,Zach Gilford
 2021,nm1477794,1,Meredith Garretson
 2021,nm1479034,1,John Douglas Thompson
-2021,nm15011211,1,Tengam Celine
 2021,nm1504650,1,Warren Kole
-2021,nm15400175,1,Joy Dev Chatterjee
 2021,nm1541272,1,Amy Seimetz
 2021,nm1546196,1,Matt Berry
 2021,nm1556631,1,Corey Reynolds
 2021,nm1561982,1,Pilou Asbæk
-2021,nm1601080,1,Greg Chun
 2021,nm1602660,1,Ben Barnes
 2021,nm1620545,1,Sophia Di Martino
 2021,nm1644112,1,Michael Cyril Creighton
 2021,nm1659221,1,Sebastian Stan
-2021,nm1711617,1,Vincent Londez
 2021,nm1724742,1,Daisy Head
 2021,nm1750491,1,David Magidoff
 2021,nm1767820,1,Samantha Hanratty
 2021,nm1813221,1,Gugu Mbatha-Raw
 2021,nm1946095,1,Frank Trigg
-2021,nm1978579,1,Nichola Burley
 2021,nm1996829,1,Nonso Anozie
-2021,nm2016723,1,Eve Hewson
 2021,nm2024644,1,Daniel Henney
 2021,nm2049911,1,Zoë Robins
-2021,nm2075270,1,Lee Jin-wook
 2021,nm2139624,1,John Hoogenakker
 2021,nm2148911,1,Wunmi Mosaku
 2021,nm2187603,1,Scott Porter
-2021,nm2245673,1,Soufiane Guerrab
-2021,nm2246199,1,Antoine Gouy
 2021,nm2253821,1,Adeel Akhtar
 2021,nm2300772,1,Oscar Wahlberg
 2021,nm2318089,1,Kate Siegel
@@ -1640,7 +1268,6 @@ startYear,nconst,appearances,primaryName
 2021,nm2896588,1,Sara Tomko
 2021,nm2901344,1,Stefania LaVie Owen
 2021,nm3012273,1,Alexandra Essoe
-2021,nm3065607,1,Ishtiyak Khan
 2021,nm3082341,1,Eugene Cordero
 2021,nm3117884,1,Joe Tippett
 2021,nm3133334,1,Brandon P Bell
@@ -1656,18 +1283,14 @@ startYear,nconst,appearances,primaryName
 2021,nm3526370,1,Brianne Howey
 2021,nm3538718,1,Nick Robinson
 2021,nm3706852,1,Desmond Chiam
-2021,nm3832707,1,Naveen Kasturia
 2021,nm3886028,1,Angourie Rice
 2021,nm3894746,1,Justin Hurtt-Dunkley
-2021,nm3941962,1,Simona Brown
 2021,nm4027543,1,Chelsea Clark
 2021,nm4182692,1,Lauren Revard
 2021,nm4292747,1,Johnny Sequoyah
-2021,nm4340724,1,Halley Kim
 2021,nm4410234,1,Hammed Animashaun
 2021,nm4413036,1,Josha Stradowski
 2021,nm4438616,1,Xavi de Guzman
-2021,nm4482922,1,Sunny Hinduja
 2021,nm4561787,1,Alice Wetterlund
 2021,nm4563869,1,Sophie Nélisse
 2021,nm4689420,1,Carrie Coon
@@ -1676,28 +1299,20 @@ startYear,nconst,appearances,primaryName
 2021,nm4960279,1,Margaret Qualley
 2021,nm5007768,1,Da'Vine Joy Randolph
 2021,nm5136993,1,Madeleine Madden
-2021,nm5148376,1,Mallika Prasad
 2021,nm5196907,1,Courtney Eaton
-2021,nm5289372,1,Yim Si-wan
-2021,nm5290643,1,Tom Bateman
 2021,nm5506401,1,Jasmin Savoy Brown
 2021,nm5625020,1,Natasha Rothwell
-2021,nm5685980,1,Rajesh Tailang
 2021,nm5735148,1,Liv Hewson
 2021,nm5992241,1,Selena Anduze
 2021,nm6073955,1,Florence Pugh
-2021,nm6449658,1,Shivankit Singh Parihar
 2021,nm6595038,1,Felix Mallard
 2021,nm6639989,1,Danny Ramirez
 2021,nm6847569,1,Sujaya Dasgupta
 2021,nm6863330,1,Cameron Mann
-2021,nm7075019,1,Robert Aramayo
-2021,nm7092125,1,Aaron Anthony
 2021,nm7165060,1,Jack Alcott
 2021,nm7210986,1,Erin Kellyman
 2021,nm7228705,1,Antonia Gentry
 2021,nm7306447,1,Leilani Shiu
-2021,nm7313350,1,Charlotte Mills
 2021,nm7393303,1,Sophie Thatcher
 2021,nm7511512,1,Sarah Catherine Hook
 2021,nm7767170,1,Freddy Carter
@@ -1707,24 +1322,16 @@ startYear,nconst,appearances,primaryName
 2021,nm8087548,1,Christian Convery
 2021,nm8133802,1,David A Payton
 2021,nm8182253,1,Andrew Michael Fama
-2021,nm8374586,1,Namita Dubey
 2021,nm8442705,1,Danielle Galligan
 2021,nm8519744,1,Marcus Rutherford
 2021,nm8653960,1,Cassian Bilton
-2021,nm8682383,1,Badri Chavan
 2021,nm8707186,1,Lalisa Manobal
-2021,nm8827769,1,Bhuvan Bam
 2021,nm8850556,1,Archie Renaux
 2021,nm8908475,1,Isabel May
-2021,nm9027804,1,Abhishek Sonpaliya
 2021,nm9072502,1,Indya Bussey
-2021,nm9180058,1,Park Gyuyoung
 2021,nm9361108,1,Judah Prehn
 2021,nm9438171,1,Jessie Mei Li
-2021,nm9521412,1,Arun Kushwah
 2021,nm9545365,1,Naledi Murray
-2021,nm9623913,1,Abhilash Thapliyal
-2021,nm9665672,1,Wi Ha-joon
 2021,nm9681735,1,Amita Suman
 2021,nm9711120,1,Anna Fiamora
 2021,nm9723807,1,Igby Rigney
@@ -1735,14 +1342,11 @@ startYear,nconst,appearances,primaryName
 2022,nm0000148,1,Harrison Ford
 2022,nm0000160,1,Ethan Hawke
 2022,nm0000191,1,Ewan McGregor
-2022,nm0000198,1,Gary Oldman
 2022,nm0000208,1,Molly Ringwald
-2022,nm0000218,1,Kristin Scott Thomas
 2022,nm0000230,1,Sylvester Stallone
 2022,nm0000469,1,James Earl Jones
 2022,nm0000501,1,Ray Liotta
 2022,nm0000545,1,Helen Mirren
-2022,nm0000596,1,Jonathan Pryce
 2022,nm0000619,1,Tim Roth
 2022,nm0000675,1,Jeanne Tripplehorn
 2022,nm0000686,1,Christopher Walken
@@ -1800,9 +1404,7 @@ startYear,nconst,appearances,primaryName
 2022,nm0652663,1,Patton Oswalt
 2022,nm0663469,1,Lana Parrilla
 2022,nm0674782,1,Harold Perrineau
-2022,nm0682960,1,Andreas Pietschmann
 2022,nm0695435,1,Chris Pratt
-2022,nm0716293,1,Saskia Reeves
 2022,nm0760151,1,Angus Sampson
 2022,nm0764527,1,Danny Sapani
 2022,nm0767242,1,Andrea Savage
@@ -1820,14 +1422,12 @@ startYear,nconst,appearances,primaryName
 2022,nm1032567,1,Pablo Schreiber
 2022,nm1036050,1,Shaun Sipos
 2022,nm10604776,1,Charlie Hall
-2022,nm10630526,1,Ashwin Vishwanath
 2022,nm10753773,1,Muhannad Ben Amor
 2022,nm1078479,1,John Cena
 2022,nm10847160,1,Suzanna Son
 2022,nm1090683,1,Roberto Montesinos
 2022,nm11004152,1,Elizabeth Dulau
 2022,nm1130496,1,Alysia Reiner
-2022,nm11359629,1,Jenny Walser
 2022,nm1137209,1,Tatiana Maslany
 2022,nm1154919,1,Liza Colón-Zayas
 2022,nm1182048,1,Becki Newton
@@ -1836,13 +1436,6 @@ startYear,nconst,appearances,primaryName
 2022,nm1209966,1,Oscar Isaac
 2022,nm1238555,1,JD Pardo
 2022,nm12422413,1,Aminah Nieves
-2022,nm12509469,1,Joe Locke
-2022,nm12510592,1,Yasmin Finney
-2022,nm12522255,1,Kizzy Edgell
-2022,nm12522256,1,William Gao
-2022,nm12522258,1,Tobie Donovan
-2022,nm12522259,1,Rhea Norwood
-2022,nm12542507,1,Isabella Wei
 2022,nm12560173,1,Nicholas Alexander Chavez
 2022,nm12606598,1,Kyo Ra
 2022,nm12616458,1,Oliver Watson
@@ -1877,21 +1470,15 @@ startYear,nconst,appearances,primaryName
 2022,nm2212031,1,Abby Elliott
 2022,nm2238815,1,Freddie Stroma
 2022,nm2315236,1,Olive Gray
-2022,nm2387806,1,Emily Beecham
 2022,nm2497049,1,Ann Akinjirin
 2022,nm2560618,1,Willa Fitzgerald
 2022,nm2599408,1,Cooper Koch
 2022,nm2636310,1,Manuel Garcia-Rulfo
 2022,nm2668086,1,Ginger Gonzaga
-2022,nm2687517,1,Chris Reilly
-2022,nm2692997,1,Christopher Chung
 2022,nm2765916,1,Matthew Needham
 2022,nm2790595,1,May Calamawy
 2022,nm2801210,1,Zenobia Shroff
-2022,nm2902567,1,Aneurin Barnard
-2022,nm2929682,1,Aimee-Ffion Edwards
 2022,nm2933542,1,Boyd Holbrook
-2022,nm2997552,1,Jonas Bloquet
 2022,nm3021103,1,Bentley Kalu
 2022,nm3033454,1,Ismael Cruz Cordova
 2022,nm3080233,1,Maria Sten
@@ -1909,19 +1496,15 @@ startYear,nconst,appearances,primaryName
 2022,nm3943919,1,Razane Jammal
 2022,nm3958148,1,Edwin Lee Gibson
 2022,nm3996999,1,Brandon Sklenar
-2022,nm4032617,1,Yann Gael
-2022,nm4110963,1,Jack Lowden
 2022,nm4141529,1,Corey Hendrix
 2022,nm4143170,1,Nimra Bucha
 2022,nm4209180,1,Sepideh Moafi
 2022,nm4420495,1,Sonoya Mizuno
-2022,nm4619619,1,Gabby Wong
 2022,nm4624730,1,Kirby Howell-Baptiste
 2022,nm4723712,1,Jon Bass
 2022,nm4911194,1,Jenna Ortega
 2022,nm4964567,1,Kyle Soller
 2022,nm4972453,1,Olivia Cooke
-2022,nm4978465,1,Corinna Brown
 2022,nm5038419,1,Nhut Le
 2022,nm5082529,1,Jen Tullock
 2022,nm5152633,1,Lionel Boyce
@@ -1931,26 +1514,21 @@ startYear,nconst,appearances,primaryName
 2022,nm5339326,1,Kurt Egyiawan
 2022,nm5473782,1,Taron Egerton
 2022,nm5547023,1,Hunter Doohan
-2022,nm5598573,1,Kit Connor
 2022,nm5601722,1,Chloe Van Landschoot
 2022,nm5612119,1,Richard Esteras
 2022,nm5795728,1,Darren Mann
 2022,nm5825519,1,Isabel Gravitt
 2022,nm6003807,1,Robert Strange
 2022,nm6077056,1,Morfydd Clark
-2022,nm6201537,1,José Pimentão
 2022,nm6238285,1,Jay Will
 2022,nm6723250,1,Jonathan Ho
 2022,nm6751671,1,Georgie Farmer
 2022,nm6851692,1,Johnny Berchtold
-2022,nm7042375,1,Kadiff Kirwan
 2022,nm7070883,1,Malia Arrayah
 2022,nm7075019,1,Robert Aramayo
 2022,nm7079414,1,Vivienne Acheampong
 2022,nm7092415,1,Kate Kennedy
 2022,nm7100086,1,Zach Cherry
-2022,nm7230577,1,Mathilde Ollivier
-2022,nm7424185,1,Rosalind Eleazar
 2022,nm7436993,1,Tramell Tillman
 2022,nm7613836,1,Samina Ahmed
 2022,nm7724722,1,Corteon Moore
@@ -1960,7 +1538,6 @@ startYear,nconst,appearances,primaryName
 2022,nm7921131,1,Pegah Ghafoori
 2022,nm7996907,1,Ricky He
 2022,nm8137263,1,Joy Sunday
-2022,nm8149945,1,Miguel Bernardeau
 2022,nm8151675,1,Yasmeen Fletcher
 2022,nm8159209,1,Natasha Culzac
 2022,nm8190914,1,Charlie Vickers
@@ -1980,14 +1557,12 @@ startYear,nconst,appearances,primaryName
 2022,nm9339750,1,Michael Benjamin Hernandez
 2022,nm9458718,1,Moses Ingram
 2022,nm9897928,1,Luke David Blumm
-2023,nm12718401,2,Paramvir Cheema
 2023,nm6180088,2,Young Mazino
 2023,nm0000114,1,Steve Buscemi
 2023,nm0000148,1,Harrison Ford
 2023,nm0000168,1,Samuel L. Jackson
 2023,nm0000332,1,Don Cheadle
 2023,nm0000621,1,Kurt Russell
-2023,nm0000627,1,Greta Scacchi
 2023,nm0000666,1,Lili Taylor
 2023,nm0000973,1,Benjamin Bratt
 2023,nm0001209,1,William Fichtner
@@ -1998,25 +1573,19 @@ startYear,nconst,appearances,primaryName
 2023,nm0005169,1,Natasha Lyonne
 2023,nm0005286,1,Haley Joel Osment
 2023,nm0005392,1,Keri Russell
-2023,nm0010837,1,Christine Adams
 2023,nm0011038,1,Jane Adams
 2023,nm0027957,1,Adjoa Andoh
 2023,nm0047392,1,Marion Bailey
 2023,nm0050959,1,Pedro Pascal
-2023,nm0066586,1,Max Beesley
-2023,nm0080409,1,Deven Bhojani
 2023,nm0121559,1,Robert John Burke
 2023,nm0147689,1,Derek Cecil
 2023,nm0159789,1,Hayden Christensen
 2023,nm0206257,1,Rosario Dawson
 2023,nm0236069,1,Penny Downie
-2023,nm0252961,1,Idris Elba
 2023,nm0265610,1,Michelle Fairley
 2023,nm0278234,1,Katie Finneran
 2023,nm0312587,1,Ruth Gemmell
-2023,nm0334318,1,Stephen Graham
 2023,nm0339304,1,Bruce Greenwood
-2023,nm0348490,1,Rajendra Gupta
 2023,nm0369184,1,Jerry Hauck
 2023,nm0374865,1,Simon Helberg
 2023,nm0381043,1,Louis Herthum
@@ -2024,15 +1593,10 @@ startYear,nconst,appearances,primaryName
 2023,nm0409262,1,Diana Lee Inosanto
 2023,nm0488953,1,Brie Larson
 2023,nm0491402,1,Hugh Laurie
-2023,nm0556453,1,Neil Maskell
 2023,nm0569337,1,Ted McGinley
 2023,nm0578853,1,Ben Mendelsohn
 2023,nm0588096,1,Christa Miller
-2023,nm0639008,1,Christian Näthe
 2023,nm0652608,1,Mirelly Taylor
-2023,nm0656644,1,Manoj Pahwa
-2023,nm0657505,1,Amol Palekar
-2023,nm0659544,1,Archie Panjabi
 2023,nm0674231,1,Rhea Perlman
 2023,nm0716490,1,Vincent Regan
 2023,nm0742929,1,Golda Rosheuvel
@@ -2048,20 +1612,10 @@ startYear,nconst,appearances,primaryName
 2023,nm0935541,1,Mary Elizabeth Winstead
 2023,nm0940128,1,Charlayne Woodard
 2023,nm1017951,1,Ato Essandoh
-2023,nm10203651,1,Vijay Kumar
-2023,nm10213410,1,Ishan Anuan Singh
-2023,nm10226502,1,Punit Tiwari
-2023,nm10533710,1,Pankaj Avadhesh Shukla
 2023,nm1070597,1,The Weeknd
-2023,nm10732950,1,Sharad Joshi
-2023,nm10837236,1,Deepali Gautam
-2023,nm10842599,1,Vaisakh Shankar
 2023,nm10847160,1,Suzanna Son
-2023,nm1106960,1,Michael Jibson
 2023,nm11091923,1,Asa Germann
 2023,nm11221274,1,Derek Luh
-2023,nm1159367,1,Sameer Kakkar
-2023,nm11733470,1,Aniruddh Roy
 2023,nm1209966,1,Oscar Isaac
 2023,nm12107527,1,Corey Mylchreest
 2023,nm12302860,1,Charithra Chandran
@@ -2071,14 +1625,9 @@ startYear,nconst,appearances,primaryName
 2023,nm13200978,1,Aria Mia Loberti
 2023,nm1341876,1,Maia Jae
 2023,nm13488564,1,Remy Holt
-2023,nm13520368,1,Vikky Kumar
-2023,nm13597133,1,Akshit Grover
 2023,nm1367802,1,Jeryl Prescott
-2023,nm1372788,1,Shahid Kapoor
 2023,nm1408543,1,David Gyasi
-2023,nm14098419,1,Aashish Kushwaha
 2023,nm1418096,1,Samantha Sloyan
-2023,nm1427076,1,Shilpa Shukla
 2023,nm14623771,1,Freddie Dennis
 2023,nm14629582,1,Ronald Gladden
 2023,nm1469236,1,Olivia Colman
@@ -2086,21 +1635,12 @@ startYear,nconst,appearances,primaryName
 2023,nm1472917,1,Zach Gilford
 2023,nm1476601,1,Marc Evan Jackson
 2023,nm1482818,1,Paul James
-2023,nm14910366,1,Yogendra Srivastava
-2023,nm15009571,1,Amritansh Vajpeyee
-2023,nm15592123,1,Jasmine Bayes
-2023,nm1589340,1,Isha Talwar
 2023,nm1653125,1,Albert Jones
 2023,nm1659547,1,Carey Mulligan
-2023,nm16674209,1,Lee Ye-Joo
-2023,nm16709257,1,Cha Seo Hyun
-2023,nm16713671,1,Choi Ji Hyun
-2023,nm1715135,1,Clare-Hope Ashitey
 2023,nm1782235,1,Ward Horton
 2023,nm1790970,1,Jessica Williams
 2023,nm18320981,1,Anthony Norman
 2023,nm1890981,1,Gabriel Luna
-2023,nm1946407,1,Kay Kay Menon
 2023,nm1947611,1,Alexander Calvert
 2023,nm1955257,1,Lars Eidinger
 2023,nm2179180,1,Rutina Wesley
@@ -2109,12 +1649,10 @@ startYear,nconst,appearances,primaryName
 2023,nm2409479,1,Mikaela Hoover
 2023,nm2416847,1,Ali Ahn
 2023,nm2428413,1,Jakob Diehl
-2023,nm2535507,1,Mukesh Chhabra
 2023,nm2544658,1,Devin Kawaoka
 2023,nm2560618,1,Willa Fitzgerald
 2023,nm2581729,1,Amanda Warren
 2023,nm2602672,1,Eve Harlow
-2023,nm2747851,1,Sukhwinder Chahal
 2023,nm2761963,1,T'Nia Miller
 2023,nm2773059,1,Gabriel Basso
 2023,nm2832424,1,Killian Scott
@@ -2125,109 +1663,69 @@ startYear,nconst,appearances,primaryName
 2023,nm2981082,1,Anders Holm
 2023,nm3042346,1,Takehiro Hira
 2023,nm3055341,1,Jennie Kim
-2023,nm3072466,1,Amaka Okafor
 2023,nm3081796,1,Steven Yeun
 2023,nm3115934,1,Morgan Davies
 2023,nm3117884,1,Joe Tippett
 2023,nm3239803,1,Kaitlyn Dever
 2023,nm3287038,1,Thomas Mann
 2023,nm3418510,1,Rahul Kohli
-2023,nm3467471,1,Dejan Bućin
 2023,nm3535066,1,Nana Mensah
-2023,nm3582197,1,Lisa Vicari
 2023,nm3592338,1,Emilia Clarke
 2023,nm3596959,1,Jaz Sinclair
 2023,nm3649584,1,Stephanie Koenig
 2023,nm3660091,1,Anna Sawai
-2023,nm3745505,1,Lee Ji-hye
-2023,nm3791454,1,Prince Kanwaljit Singh
 2023,nm3813115,1,Aja Naomi King
-2023,nm3832707,1,Naveen Kasturia
-2023,nm3832935,1,Atisha Naik
 2023,nm3835303,1,Lizze Broadway
 2023,nm3836977,1,Louis Hofmann
 2023,nm3953855,1,Samuel Hoeksema
-2023,nm3993149,1,Gippy Grewal
 2023,nm4042991,1,Warren Burke
-2023,nm4043111,1,Vijay Sethupathi
 2023,nm4169922,1,Kiersey Clemons
-2023,nm4226964,1,Im Yoon-ah
 2023,nm4334711,1,Joseph Lee
 2023,nm4399227,1,Ali Wong
 2023,nm4480988,1,Sarah Desjardins
-2023,nm4482922,1,Sunny Hinduja
 2023,nm4578161,1,Luciane Buchanan
 2023,nm4590767,1,Mari Yamamoto
 2023,nm4667984,1,Kingsley Ben-Adir
 2023,nm4688824,1,Erica Hernandez
-2023,nm4699005,1,Mohit Malik
-2023,nm4710582,1,Kim Ga-eun
 2023,nm4854961,1,Ivanna Sakhno
 2023,nm4863166,1,Armand Aucamp
-2023,nm4964567,1,Kyle Soller
 2023,nm5007768,1,Da'Vine Joy Randolph
 2023,nm5018289,1,Mackenyu
-2023,nm5052988,1,Vijay Nikam
 2023,nm5097044,1,Isabela Merced
-2023,nm5267231,1,Prathamesh Parab
-2023,nm5375138,1,Happy Ranajit
 2023,nm5579092,1,Sam Clemmett
 2023,nm5604932,1,Patrick Walker
-2023,nm5637317,1,Raashi Khanna
 2023,nm5674649,1,London Thor
-2023,nm5675066,1,Lee Jun-ho
-2023,nm5719506,1,Vijayant Kohli
 2023,nm5730649,1,Lewis Pullman
 2023,nm5770115,1,James Dryden
 2023,nm5828485,1,Maddie Phillips
 2023,nm6024291,1,Rachel Stubington
-2023,nm6024635,1,Shira Haas
 2023,nm6042130,1,India Amarteifio
-2023,nm6071674,1,Bhuvan Arora
 2023,nm6111829,1,Corin Silva
 2023,nm6145348,1,Blair Beeken
 2023,nm6185683,1,Emily Rudd
 2023,nm6237275,1,Arienne Mandi
 2023,nm6341515,1,Hari Nef
-2023,nm6414863,1,George Parker
 2023,nm6639989,1,Danny Ramirez
 2023,nm6675440,1,Lily-Rose Depp
-2023,nm6718695,1,Go Won-Hee
 2023,nm6733105,1,Samuel Adewunmi
-2023,nm6772557,1,Choi Tae-hwan
-2023,nm6791921,1,Tom Mothersdale
-2023,nm6798708,1,Shriya Pilgaonkar
 2023,nm6812060,1,Natasha Liu Bordizzo
 2023,nm6826652,1,Fola Evans-Akingbola
 2023,nm6892743,1,Jacob Romero
 2023,nm6938015,1,Moses Sumney
 2023,nm6953501,1,Luna Wedler
 2023,nm6976735,1,Rachel Sennott
-2023,nm7066351,1,Jacob Fortune-Lloyd
-2023,nm7197036,1,Jaswant Dalal
 2023,nm7501381,1,Taz Skylar
 2023,nm7509838,1,Rachel Kaly
-2023,nm7609313,1,Ahn Se-ha
 2023,nm7838852,1,Iñaki Godoy
-2023,nm7908252,1,Akasa Singh
 2023,nm8005914,1,Alex Bonifer
-2023,nm8013243,1,Nitya Mathur
 2023,nm8037342,1,Lukita Maxwell
 2023,nm8165602,1,Bella Ramsey
 2023,nm8314228,1,Cailee Spaeny
-2023,nm8357122,1,Synnove Karlsen
 2023,nm8374329,1,Luke Tennie
 2023,nm8566784,1,Eman Esfandi
-2023,nm8753399,1,Mukteshwara Ojha
 2023,nm8773928,1,Patti Harrison
-2023,nm8827769,1,Bhuvan Bam
 2023,nm9160593,1,Arsema Thomas
-2023,nm9300463,1,Tamanna Sharma
-2023,nm9439999,1,Abhinav Anand
-2023,nm9577427,1,Ambrish Verma
 2023,nm9714176,1,Aidan Scott
-2023,nm9882666,1,Babla Kochar
-2023,nm9909820,1,Jairoop Jeevan
 2024,nm0000124,1,Jennifer Connelly
 2024,nm0000173,1,Nicole Kidman
 2024,nm0000193,1,Demi Moore
@@ -2235,7 +1733,6 @@ startYear,nconst,appearances,primaryName
 2024,nm0000225,1,Christian Slater
 2024,nm0000317,1,Clancy Brown
 2024,nm0000579,1,Ron Perlman
-2024,nm0000613,1,Joely Richardson
 2024,nm0000630,1,Liev Schreiber
 2024,nm0000671,1,Billy Bob Thornton
 2024,nm0001034,1,Rosalind Chao
@@ -2245,9 +1742,7 @@ startYear,nconst,appearances,primaryName
 2024,nm0001833,1,Emily Watson
 2024,nm0002907,1,Alexander Skarsgård
 2024,nm0004729,1,Michael Beach
-2024,nm0005068,1,Vinnie Jones
 2024,nm0005123,1,Ali Larter
-2024,nm0035514,1,Richard Armitage
 2024,nm0038355,1,Tadanobu Asano
 2024,nm0040995,1,Dave Attell
 2024,nm0068338,1,Kristen Bell
@@ -2262,7 +1757,6 @@ startYear,nconst,appearances,primaryName
 2024,nm0192377,1,Liam Cunningham
 2024,nm0196654,1,Daniel Dae Kim
 2024,nm0200452,1,Paul Dano
-2024,nm0204583,1,Essie Davis
 2024,nm0249291,1,Joel Edgerton
 2024,nm0252238,1,Carmen Ejogo
 2024,nm0266824,1,Dakota Fanning
@@ -2274,137 +1768,79 @@ startYear,nconst,appearances,primaryName
 2024,nm0330195,1,Michael Hitchcock
 2024,nm0350453,1,Jake Gyllenhaal
 2024,nm0355910,1,Michael C. Hall
-2024,nm0428765,1,Mark Lewis Jones
 2024,nm0437626,1,Jenne Kang
 2024,nm0446672,1,Michael Kelly
 2024,nm0455058,1,Matthew Yang King
-2024,nm0461136,1,Keira Knightley
-2024,nm0474604,1,Mrinal Kulkarni
-2024,nm0484104,1,Sarah Lancashire
 2024,nm0497631,1,Lee Jung-jae
 2024,nm0498004,1,Paul Sun-Hyung Lee
 2024,nm0504962,1,Ken Leung
 2024,nm0518836,1,Kenneth Lonergan
-2024,nm0525921,1,Joanna Lumley
 2024,nm0526985,1,Patti LuPone
 2024,nm0555500,1,Elizabeth Marvel
 2024,nm0562003,1,Jodhi May
-2024,nm0570570,1,Tim McInnerny
 2024,nm0587396,1,Christina Milian
 2024,nm0609944,1,Wagner Moura
 2024,nm0640055,1,Deirdre O'Connell
-2024,nm0728262,1,Mukesh Rishi
-2024,nm0740500,1,Amanda Root
 2024,nm0744331,1,Theo Rossi
 2024,nm0750468,1,Debra Jo Rupp
 2024,nm0760796,1,Hiroyuki Sanada
 2024,nm0765597,1,Peter Sarsgaard
 2024,nm0778831,1,Andrew Scott
-2024,nm0792908,1,Shilpa Shetty Kundra
 2024,nm0801051,1,Jimmi Simpson
-2024,nm0815317,1,Nina Sosanya
 2024,nm0865626,1,Jackie Tohn
-2024,nm0873744,1,Sam Troughton
 2024,nm0880081,1,Leslie Uggams
 2024,nm0900351,1,Vittorio Viviani
-2024,nm0924210,1,Ben Whishaw
-2024,nm0931165,1,Lia Williams
 2024,nm0931404,1,Olivia Williams
 2024,nm0934008,1,Reno Wilson
 2024,nm0938950,1,Benedict Wong
-2024,nm10044654,1,Jang Gyu-ri
-2024,nm10225996,1,Ambika Mod
-2024,nm1030244,1,Chukwudi Iwuji
-2024,nm1055621,1,Jung Dong-hwan
-2024,nm10582505,1,Ella Lily Hyland
-2024,nm1059103,1,Vivek Oberoi
 2024,nm1063517,1,Kathryn Hahn
-2024,nm10695146,1,Leo Woodall
 2024,nm10810538,1,Jess Hong
 2024,nm10811852,1,Gennaro Arena
 2024,nm1091393,1,Eliot Sumner
-2024,nm1091448,1,Mayyank Taandon
 2024,nm11019407,1,Kiawentiio
-2024,nm11101960,1,Han Jae-yi
 2024,nm11139032,1,Gordon Cormier
 2024,nm11331875,1,Annabel O'Hagan
 2024,nm11403645,1,Yuki Kura
-2024,nm11408440,1,Im Chul-soo
-2024,nm11493219,1,Jeong Ji-hwan
-2024,nm1183224,1,Michael Wildman
 2024,nm12093817,1,Josh Heuston
 2024,nm12151266,1,Elizabeth Yu
 2024,nm12509469,1,Joe Locke
-2024,nm12542507,1,Isabella Wei
 2024,nm12569797,1,Darragh Cowley
-2024,nm1275138,1,Choi Kwang-il
 2024,nm1279721,1,Sharon Horgan
 2024,nm1282966,1,O-T Fagbenle
-2024,nm12843595,1,Amber Grappy
 2024,nm1304386,1,Stephen Campbell Moore
-2024,nm13171052,1,Heo Nam-jun
-2024,nm13246787,1,Daniel Burt
 2024,nm1353808,1,James Martinez
 2024,nm13590215,1,Chau Naumova
 2024,nm1379938,1,Travis Fimmel
 2024,nm13937309,1,Eushin Lee
-2024,nm14340552,1,Stephane Fichet
 2024,nm14551692,1,Chase Infiniti
-2024,nm1519666,1,Eddie Redmayne
 2024,nm1550948,1,Ruth Negga
-2024,nm15670937,1,Thea Taylor-Morgan
 2024,nm15757084,1,Beverly Glover
-2024,nm1589340,1,Isha Talwar
-2024,nm16046783,1,Charlotte Rice-Foley
-2024,nm1631384,1,Emmett J. Scanlan
-2024,nm1748819,1,Shweta Tiwari
 2024,nm1854135,1,Okwui Okpokwasili
 2024,nm1854211,1,Charlie Barnett
 2024,nm1865759,1,Daniel J. Watts
-2024,nm1870434,1,Eleanor Tomlinson
-2024,nm1881661,1,Yoo Yeon-seok
-2024,nm1915282,1,Eleanor Matsuura
 2024,nm1926865,1,Johnny Flynn
 2024,nm2016723,1,Eve Hewson
 2024,nm2020109,1,Ishaan Khatter
 2024,nm2028579,1,James Jordan
-2024,nm2028773,1,Marcus Garvey
 2024,nm2030779,1,Moises Arias
-2024,nm2043234,1,Khalid Abdalla
-2024,nm2059560,1,Sule Rimi
 2024,nm2094731,1,Akiko Kobayashi
 2024,nm2129662,1,Cristin Milioti
 2024,nm2201555,1,Aubrey Plaza
 2024,nm2204675,1,Frances Turner
-2024,nm2216549,1,Úrsula Corberó
-2024,nm2217601,1,Andrew Buchan
-2024,nm2253821,1,Adeel Akhtar
 2024,nm2255973,1,Donald Glover
 2024,nm2343418,1,Aaron Moten
 2024,nm2416847,1,Ali Ahn
-2024,nm2546012,1,Kaya Scodelario
 2024,nm2555462,1,Eiza González
 2024,nm2581521,1,Austin Butler
-2024,nm2588194,1,Danny Kirrane
 2024,nm2617600,1,Patrick Gibson
 2024,nm2624644,1,William Smillie
-2024,nm2721631,1,Jon Arias
-2024,nm2736476,1,Lashana Lynch
 2024,nm2770519,1,David H. Holmes
-2024,nm2821544,1,Sharad Kelkar
 2024,nm2835616,1,Dean-Charles Chapman
-2024,nm2882021,1,Michelle Keegan
 2024,nm2922572,1,Johnny Pemberton
 2024,nm2930503,1,Jack Reynor
-2024,nm2934977,1,Jessica Gunning
-2024,nm2952645,1,Jonny Weldon
 2024,nm3020280,1,Rebecca Henderson
-2024,nm3025293,1,John Macmillan
 2024,nm3042346,1,Takehiro Hira
-2024,nm3238734,1,Thomas Coombes
-2024,nm3246138,1,Rituraj Singh
 2024,nm3254274,1,Manny Jacinto
-2024,nm3289096,1,Sidharth Malhotra
 2024,nm3435025,1,Jade Anouka
 2024,nm3480246,1,Ella Purnell
 2024,nm3550886,1,Sasheer Zamata
@@ -2412,24 +1848,17 @@ startYear,nconst,appearances,primaryName
 2024,nm3627601,1,Meghann Fahy
 2024,nm3660091,1,Anna Sawai
 2024,nm3734217,1,Ruy Iskandar
-2024,nm3772243,1,Theo James
 2024,nm3853652,1,Jodie Turner-Smith
 2024,nm3912883,1,Dayo Okeniyi
-2024,nm3958526,1,Daniel Ings
 2024,nm3964350,1,Amandla Stenberg
 2024,nm3985937,1,Timothy Simons
 2024,nm4008605,1,Cosmo Jarvis
-2024,nm4010671,1,Andrew Koji
-2024,nm4017905,1,Michael Vu
 2024,nm4020501,1,Dallas Liu
-2024,nm4050697,1,Harry Goodwins
 2024,nm4224109,1,Maya Erskine
 2024,nm4360085,1,Callum Turner
-2024,nm4380306,1,Adam Loxley
 2024,nm4392084,1,Maurizio Lombardi
 2024,nm4419771,1,Justine Lupe
 2024,nm4534452,1,Jordan Coulson
-2024,nm4560103,1,Omari Douglas
 2024,nm4561559,1,Renate Reinsve
 2024,nm4625502,1,Oakes Fegley
 2024,nm4779415,1,Kingston Rumi Southwick
@@ -2439,28 +1868,18 @@ startYear,nconst,appearances,primaryName
 2024,nm5066946,1,Alex Shimizu
 2024,nm5181257,1,Ben Radcliffe
 2024,nm5189784,1,Alex Sharp
-2024,nm5204923,1,Oh Hyun-kyung
 2024,nm5234753,1,Saamer Usmani
 2024,nm5381254,1,Jovan Adepo
-2024,nm5393511,1,Brendan Quinn
 2024,nm5463002,1,Molly Brown
-2024,nm5647934,1,Shalom Brune-Franklin
 2024,nm5739369,1,Francesca Romana Bergamo
 2024,nm5750747,1,Dave Register
-2024,nm5776744,1,Dino Fetscher
-2024,nm5821347,1,Danya Griver
 2024,nm6247071,1,Billy Howle
 2024,nm6299724,1,Sam Nivola
 2024,nm6438548,1,Tate Birchmore
 2024,nm6599324,1,Sea Shimooka
-2024,nm6623407,1,Ben Hall
 2024,nm6748436,1,Dafne Keen
-2024,nm6876120,1,Richard Gadd
-2024,nm6914447,1,Chae Soo-bin
-2024,nm6933236,1,Logan Dean
 2024,nm6934058,1,Joonas Suotamo
 2024,nm7031491,1,Yûki Kedôin
-2024,nm7064768,1,Benjamin Clémentine
 2024,nm7104160,1,David Shields
 2024,nm7251080,1,Marlo Kelly
 2024,nm7474882,1,Kayla Wallace
@@ -2477,10 +1896,8 @@ startYear,nconst,appearances,primaryName
 2024,nm9538402,1,Leah Brady
 2024,nm9761681,1,Faoileann Cunningham
 2024,nm9888425,1,Jonas Moore
-2024,nm9927131,1,Nava Mau
 2025,nm0131966,2,Bill Camp
 2025,nm0000102,1,Kevin Bacon
-2025,nm0000112,1,Pierce Brosnan
 2025,nm0000132,1,Claire Danes
 2025,nm0000134,1,Robert De Niro
 2025,nm0000179,1,Jude Law
@@ -2489,7 +1906,6 @@ startYear,nconst,appearances,primaryName
 2025,nm0000260,1,Joan Allen
 2025,nm0000291,1,Angela Bassett
 2025,nm0000352,1,Vincent D'Onofrio
-2025,nm0000545,1,Helen Mirren
 2025,nm0000546,1,Matthew Modine
 2025,nm0000554,1,Sam Neill
 2025,nm0000867,1,Jason Bateman
@@ -2505,35 +1921,23 @@ startYear,nconst,appearances,primaryName
 2025,nm0051509,1,Eric Bana
 2025,nm0052186,1,Jonathan Banks
 2025,nm0054697,1,Ike Barinholtz
-2025,nm0066073,1,Rajat Bedi
 2025,nm0110168,1,Connie Britton
 2025,nm0135221,1,Lizzy Caplan
-2025,nm0151668,1,Christina Chang
 2025,nm0158626,1,John Cho
 2025,nm0163988,1,Clark Gregg
-2025,nm0175916,1,Paddy Considine
 2025,nm0186505,1,Bryan Cranston
 2025,nm0204583,1,Essie Davis
-2025,nm0219967,1,Bobby Deol
 2025,nm0227759,1,Peter Dinklage
 2025,nm0266824,1,Dakota Fanning
-2025,nm0296219,1,Joanne Froggatt
-2025,nm0328828,1,Matthew Goode
-2025,nm0334318,1,Stephen Graham
 2025,nm0347375,1,Tim Guinee
 2025,nm0355910,1,Michael C. Hall
 2025,nm0358316,1,Jon Hamm
-2025,nm0362766,1,Tom Hardy
-2025,nm0409837,1,Bidi Iredale
 2025,nm0478762,1,Katherine LaNasa
-2025,nm0531808,1,Kelly Macdonald
 2025,nm0547800,1,Ken Marino
 2025,nm0574535,1,Jamie McShane
 2025,nm0616543,1,Ntare Guma Mbaho Mwine
 2025,nm0629855,1,Julianne Nicholson
 2025,nm0645781,1,Enuka Okuma
-2025,nm0656644,1,Manoj Pahwa
-2025,nm0670196,1,Alison Peebles
 2025,nm0671567,1,Michael Peña
 2025,nm0687146,1,Jesse Plemons
 2025,nm0687947,1,Tamara Podemski
@@ -2543,35 +1947,26 @@ startYear,nconst,appearances,primaryName
 2025,nm0749263,1,Mark Ruffalo
 2025,nm0781533,1,Rhea Seehorn
 2025,nm0794896,1,Miriam Shor
-2025,nm0803397,1,Jamie Sives
 2025,nm0803889,1,Bill Skarsgård
 2025,nm0811242,1,Brittany Snow
 2025,nm0813101,1,Felix Solis
 2025,nm0831557,1,Nicholas Stoller
-2025,nm0871873,1,Christine Tremarco
 2025,nm0874232,1,Raoul Max Trujillo
 2025,nm0895235,1,Carlos-Manuel Vesga
-2025,nm0909620,1,Dylan Walsh
-2025,nm0910180,1,Ashley Walters
 2025,nm0924154,1,Shea Whigham
 2025,nm0926086,1,Isiah Whitlock Jr.
 2025,nm0953882,1,David Zayas
 2025,nm0957909,1,Ayelet Zurer
-2025,nm0971731,1,Jordan Byrne
 2025,nm10002326,1,Matilda Lawler
-2025,nm10406290,1,Conor McKenna
 2025,nm10430587,1,Max Reeves
 2025,nm10452433,1,Clara Stack
 2025,nm1047883,1,Dominic Fumusa
-2025,nm10487266,1,Sahher Bambba
-2025,nm1052141,1,Geoff Bell
 2025,nm10526732,1,Shabana Azeez
 2025,nm1063517,1,Kathryn Hahn
 2025,nm1083404,1,Sarah Shahi
 2025,nm1097351,1,Glenn Howerton
 2025,nm12048955,1,Derek Hinkey
 2025,nm1214435,1,Charlie Cox
-2025,nm12241997,1,Hudson Williams
 2025,nm1229640,1,Hoon Lee
 2025,nm12302587,1,Akshay Khanna
 2025,nm12391426,1,Shawnee Pourier
@@ -2584,36 +1979,28 @@ startYear,nconst,appearances,primaryName
 2025,nm13068736,1,Arian S. Cartaya
 2025,nm13090813,1,Emilia Suárez
 2025,nm1320827,1,Randall Park
-2025,nm1326440,1,Mark Bonnar
 2025,nm1337350,1,Jay Ellis
 2025,nm1405398,1,Dan Stevens
 2025,nm14054544,1,Ezra Franky
 2025,nm1446972,1,Nikki M. James
 2025,nm14505263,1,Patrick Ball
-2025,nm1472197,1,Manish Chaudhari
 2025,nm1478285,1,Zabryna Guevara
 2025,nm15432256,1,Ezra Wilson
 2025,nm15675907,1,Eli Kollman
 2025,nm1569067,1,Wilson Bethel
-2025,nm1587175,1,Mona Singh
 2025,nm1601397,1,Olivia Munn
 2025,nm1635244,1,Susan Kelechi Watson
 2025,nm16369522,1,Ben Lewis Doherty
-2025,nm16369583,1,Owen Cooper
 2025,nm16376496,1,Duke McCloud
-2025,nm16432454,1,Amelie Pease
-2025,nm1661565,1,Steven Miller
 2025,nm1663252,1,Chris Chalk
 2025,nm1670601,1,Tom Pelphrey
 2025,nm1671147,1,Cleopatra Coleman
 2025,nm1679669,1,Rosemarie DeWitt
 2025,nm16921157,1,Tayden Jax Ryan
-2025,nm17114289,1,Tajinder Singh Chana
 2025,nm1731401,1,Edwina Findley
 2025,nm1760272,1,Margarita Levieva
 2025,nm1782292,1,Hettienne Park
 2025,nm17861838,1,Darinka Arones
-2025,nm17983534,1,Shaun Starr
 2025,nm1875040,1,Fiona Dourif
 2025,nm1959501,1,Babou Ceesay
 2025,nm1986622,1,DeWanda Wise
@@ -2621,7 +2008,6 @@ startYear,nconst,appearances,primaryName
 2025,nm2018237,1,Taylor Kitsch
 2025,nm2019219,1,Josh Segarra
 2025,nm2062731,1,Lily Santiago
-2025,nm2068892,1,Franco Lo Presti
 2025,nm2212031,1,Abby Elliott
 2025,nm2228294,1,Gerran Howell
 2025,nm2237768,1,Soledad Campos
@@ -2643,15 +2029,12 @@ startYear,nconst,appearances,primaryName
 2025,nm2851530,1,Dane DeHaan
 2025,nm2913547,1,Samba Schutte
 2025,nm2948025,1,Aimee Carrero
-2025,nm2957696,1,François Arnaud
 2025,nm2969015,1,Lena Hall
 2025,nm2976800,1,Isa Briones
 2025,nm2997668,1,Krys Marshall
 2025,nm3072466,1,Amaka Okafor
 2025,nm3090492,1,Menik Gooneratne
-2025,nm3091498,1,Lara Pulver
 2025,nm3117884,1,Joe Tippett
-2025,nm3160438,1,Alexej Manvelov
 2025,nm3314705,1,David Rysdahl
 2025,nm3341074,1,Bubba Weiler
 2025,nm3371346,1,Tattiawna Jones
@@ -2662,13 +2045,10 @@ startYear,nconst,appearances,primaryName
 2025,nm3681769,1,Chase Sui Wonders
 2025,nm3692947,1,Eunice Bae
 2025,nm3747611,1,Odessa Young
-2025,nm3778244,1,Mandeep Dhillon
 2025,nm3821405,1,Jake Lacy
 2025,nm3841091,1,Adarsh Gourav
 2025,nm3846175,1,Taylor Dearden
-2025,nm3849670,1,Faye Marsay
 2025,nm3867299,1,Alex Lawther
-2025,nm4006608,1,Chloe Pirrie
 2025,nm4104437,1,Anna Mhairi
 2025,nm4162863,1,Britne Oldford
 2025,nm4163356,1,McKinley Belcher III
@@ -2680,50 +2060,38 @@ startYear,nconst,appearances,primaryName
 2025,nm5273863,1,Matthew Elam
 2025,nm5381254,1,Jovan Adepo
 2025,nm5444837,1,Sope Dirisu
-2025,nm5644335,1,Raghav Juyal
 2025,nm5818222,1,Al Mitchell
 2025,nm5825519,1,Isabel Gravitt
 2025,nm6051296,1,Nicole Brydon Bloom
 2025,nm6086835,1,Kadia Saraf
 2025,nm6096118,1,Sophia Lillis
 2025,nm6161734,1,Molly Griggs
-2025,nm6196619,1,Callan Potter
 2025,nm6262342,1,Gus Birney
 2025,nm6300208,1,Anji White
 2025,nm6408859,1,Michael Gandolfini
-2025,nm6462592,1,Austin Haynes
 2025,nm6588867,1,Anthony Ramos
 2025,nm6596215,1,Jonathan Ajayi
 2025,nm6631562,1,Genneya Walton
 2025,nm6823048,1,Blake Cameron James
 2025,nm6854116,1,Milly Alcock
-2025,nm6978918,1,Anson Boon
 2025,nm7119347,1,Trevor Salter
-2025,nm7129246,1,Leah Byrne
 2025,nm7132577,1,Lyric Ross
 2025,nm7165060,1,Jack Alcott
 2025,nm7193146,1,Erana James
-2025,nm7470906,1,Teddie Allen
 2025,nm7584612,1,Jaren Merrell
 2025,nm7584896,1,Sydney Chandler
-2025,nm7786671,1,Lakshya
 2025,nm8022229,1,Amanda Christine
 2025,nm8115265,1,Silvia Dionicio
 2025,nm8123971,1,Percy Daggs IV
 2025,nm8180163,1,Lily Newmark
 2025,nm8284671,1,Arty Froushan
-2025,nm8387572,1,Anya Singh
-2025,nm8732963,1,Erin Doherty
 2025,nm8779346,1,Samuel Blenkin
 2025,nm8806564,1,Aliyah Mastin
 2025,nm8818808,1,Keyla Monterroso Mejia
 2025,nm8844328,1,Fabien Frankel
 2025,nm8917494,1,Zoe Terakes
 2025,nm9096847,1,Thuso Mbedu
-2025,nm9258154,1,Ksenia Daniela Kharlamova
 2025,nm9584861,1,Dominique Thorne
 2025,nm9607255,1,Supriya Ganesh
 2025,nm9686861,1,Aleyse Shannon
-2025,nm9710799,1,Connor Storrie
-2025,nm9936355,1,Aaron McVeigh
 2025,nm9969560,1,Charlie Evans
