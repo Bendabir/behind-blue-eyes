@@ -1,6 +1,9 @@
 # Behind Blue Eyes
 
-This work is linked to a blog post : https://blog.bendabir.com/blog/behind-blue-eyes
+This work is linked to a series of blog posts :
+1. [https://blog.bendabir.com/blog/behind-blue-eyes-part-1/](https://blog.bendabir.com/blog/behind-blue-eyes-part-1/)
+2. [https://blog.bendabir.com/blog/behind-blue-eyes-part-2/](https://blog.bendabir.com/blog/behind-blue-eyes-part-2/)
+3. [https://blog.bendabir.com/blog/behind-blue-eyes-part-3/](https://blog.bendabir.com/blog/behind-blue-eyes-part-3/)
 
 Data and analysis are based on the following study :
 
